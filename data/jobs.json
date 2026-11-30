@@ -1,7 +1,491 @@
 {
- "updated": "2026-11-29T19:58:03+00:00",
+ "updated": "2026-11-30T02:28:16+00:00",
  "count": 600,
  "jobs": [
+  {
+   "id": "a2a2dd878024",
+   "title": "现在最抢手的数字营销自由职业机会是什么？",
+   "desc": "​\n\n大家好！\n\n寻求探索数字营销领域的自由职业并了解目前哪些服务需求量很大。\n\n希望听到数字营销人员、自由职业者、机构所有者和积极招聘人员的意见。\n\n有几个问题：\n\n1. 目前哪些数字营销技能的需求量最大？\n\n2. 企业是否正在寻找社交媒体经理、SEO 专家、内容策略师、效果营销人员或其他人员？\n\n3.有没有初学者的需求，或者",
+   "cat": "marketing",
+   "source": "海外在招",
+   "published": "2026-11-30T02:23:02+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "dbbf73617fc0",
+   "title": "# 📅 远程岗位周报 |",
+   "desc": "# 📅 远程岗位周报 | \n\n## 🌟 本周概览\n过去7天，Web3与AI融合领域成为远程招聘的核心驱动力。从Bifrost、Nous Research到Ondo Finance，顶级项目持续释放高阶职位。薪资方面，美元结算的全球化岗位仍占据主流，但针对中国候选人的友好度明显提升，多个平台（如Rebase、Job3 Community）专门标注\"Accepts China Candidates: Yes/True\"。\n\n本周亮点在于**游戏特效**、**AIGC设计**及**量化运营**类岗位的爆发式增长。薪资跨度极大，从$640的基础运营岗到$11,200+的资深管理岗并存。值得注意的是，部分国内知名公司（如Hotcoin、惊蛰量化）大量释放海外远程HC，且明确接受中国籍员工申请。\n\n---\n\n## 🔥 趋势要点\n\n1. **Web3 + AI 深度融合**：纯Web3开发或纯AI应用减少，组合型岗位（如Data Engineer + Web3, AIGC Designer + Crypto）成为新宠。Nous Research、ReifyDB等基础设施项目急需技",
+   "cat": "web3",
+   "source": "海外在招",
+   "published": "2026-11-30T02:03:17+00:00",
+   "salary": "$640",
+   "remote": true,
+   "web3": true
+  },
+  {
+   "id": "ae6bb50e4249",
+   "title": "[报价] 可靠、实惠的 VA / 数据输入 /聊天支持，每小时 2-3 美元",
+   "desc": "我是自由职业者，但我速度快、细心、反应灵敏，我会了解您的任务需要的任何内容。\n\n**我可以帮助：**\n\n* Excel 和 Google Sheets 中的数据输入\n* 输入文档和基本转录\n* 收件箱排序、日程安排和简单管理\n* 复制粘贴研究和建筑清单\n* 根据您给我的时间表发布社交媒体信息\n* 实时聊天或客户回复用英语\n\n**为什么与我合作：** 我会快速回复，仔细检查我的工作，并随时向您通报最新情况，以便您永远不会离开。",
+   "cat": "marketing",
+   "source": "海外在招",
+   "published": "2026-11-30T01:53:50+00:00",
+   "salary": "$2-3",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "c6cb095c19df",
+   "title": "[招聘]（地点或在线）此处显示头衔",
+   "desc": "[已删除]",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-30T01:42:52+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "2a1b5a59ecdd",
+   "title": "[招聘] 重建 3D 打印模型",
+   "desc": "[已删除]",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-30T01:31:08+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "a3e8894f95e2",
+   "title": "[报价] 3 封为您的产品编写的冷邮件 — 12 美元，24 小时内送达",
+   "desc": "[已删除]",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-30T01:18:59+00:00",
+   "salary": "$12,",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "d3761a5375c8",
+   "title": "[招聘]嗨！找人为我即将推出的应用程序制作一个简短的宣传视频。",
+   "desc": "",
+   "cat": "design",
+   "source": "海外在招",
+   "published": "2026-11-30T01:12:22+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "9f78e8620a4d",
+   "title": "[任务] 做一个 20 秒的虚假推荐 = 10 美元",
+   "desc": "[已删除]",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-30T01:11:04+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "bddce258d91c",
+   "title": "[招聘] 撰写一篇 800-1,000 字的贸易文章 – 120 美元（美国，欢迎学生）",
+   "desc": "我们是新英格兰的一家商业清洁公司。我们需要一位作家为国际清洁行业期刊撰写一篇专家文章：规划冬季建筑清洁的实用建议。\n\n* 提供完整的简介和逐节大纲\n* 800–1,000字，简单实用，无销售语言\n* 必须由您编写，**无 AI 工具**\n* 汇票截止日期为 12 月 7 日；一轮编辑\n* 120 美元一律，货到付款\n\n仅限美国作家。新闻、英语和传播专业的学生",
+   "cat": "writing",
+   "source": "海外在招",
+   "published": "2026-11-30T01:07:25+00:00",
+   "salary": "$120",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "4e939a1cf56c",
+   "title": "虚拟助理：数据输入和推广",
+   "desc": "我正在寻找一位可靠的虚拟助理，他可以为我持续开展三项核心活动",
+   "cat": "support",
+   "source": "海外在招",
+   "published": "2026-11-30T00:58:41+00:00",
+   "salary": "USD 6.4 - 12",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "874348fa365c",
+   "title": "[招聘] 重建 3D 打印模型",
+   "desc": "[ \n \n几年前，我从朋友那里得到了这个 3D 打印作为礼物（见照片）。我现在正在尝试复制它，但我们都找不到 3D 模型。我愿意花 5 美元购买一个尽可能准确地匹配这个姿势的模型。请随意:)",
+   "cat": "design",
+   "source": "海外在招",
+   "published": "2026-11-30T00:55:29+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "c1ecf4fbd852",
+   "title": "虚拟女助理需要 – 数据输入、网络研究和管理支持",
+   "desc": "我们正在寻找一位可靠且注重细节的虚拟助理来帮助日常管理",
+   "cat": "support",
+   "source": "海外在招",
+   "published": "2026-11-30T00:27:01+00:00",
+   "salary": "USD 10000 - 30000",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "44bdb3da16fe",
+   "title": "[远程招聘] 韩剧/韩剧内容采购专家 – 每个概念 12 美元",
+   "desc": "我们正在寻找一位具有采购和准备短视频资产经验的韩剧/韩剧粉丝，以支持已建立的亚洲戏剧社交媒体内容渠道。\n\n**职责：**\n\n* 根据批准的内容概念确定相关的戏剧场景。\n* 每个概念来源并准备 3-5 个简短的高质量原始视频剪辑（通常每个剪辑 10 秒或更短）。\n* 准备适合垂直社交媒体内容的素材 (9:16)。\n* 必要时使用视频提高素材质量",
+   "cat": "marketing",
+   "source": "海外在招",
+   "published": "2026-11-29T23:36:48+00:00",
+   "salary": "$12",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "05d2a025ce31",
+   "title": "[招聘] 需要经济实惠的剧作家/舞台编剧",
+   "desc": "[已删除]",
+   "cat": "writing",
+   "source": "海外在招",
+   "published": "2026-11-29T23:20:29+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "bbb7452fa519",
+   "title": "[报价] 2 个缩略图，价格为 2 美元",
+   "desc": "",
+   "cat": "design",
+   "source": "海外在招",
+   "published": "2026-11-29T23:13:11+00:00",
+   "salary": "$2",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "8983fb34404b",
+   "title": "[报价] 2 个缩略图，价格为 2 美元",
+   "desc": "[已删除]",
+   "cat": "design",
+   "source": "海外在招",
+   "published": "2026-11-29T23:12:34+00:00",
+   "salary": "$2",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "5d09543e28e6",
+   "title": "[招聘] 我们正在招聘：远程B2B 预约设置者和销售结束者",
+   "desc": "我们正在寻找积极进取、以结果为导向的个人来帮助我们创造商机并完成 B2B 交易。\n\n**可用职位**\n\n**1. B2B 预约制定者**\n\n* 研究并识别潜在的商业客户。\n* 通过电子邮件、LinkedIn 和其他渠道联系决策者。\n* 根据我们的目标客户标准筛选潜在客户。\n* 预订与感兴趣且符合资格的企业的会议。\n* 跟进潜在客户并维持有组织的渠道。\n\n**薪酬：** $",
+   "cat": "data",
+   "source": "海外在招",
+   "published": "2026-11-29T22:52:56+00:00",
+   "salary": "$12/hour",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "423d2d0987ae",
+   "title": "[报价]我将在我的服务器中以便宜的价格处理您的 Node.js、Python、Next.js、Docker 应用程序和私人游戏服务器的托管和部署",
+   "desc": "[已删除]",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T22:49:08+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "0b09fa741e67",
+   "title": "[招聘]美国全栈开发 - 早期启动",
+   "desc": "[已删除]",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T22:41:14+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "d82b8a85a7d2",
+   "title": "远程 SAP R2R 功能和系统集成主管 — PROSTAFF Schweiz GmbH",
+   "desc": "对于复杂的 SAP S/4HANA 转换，我们正在寻找经验丰富的记录到报告 (R2R) 功能和系统集成主管。您将领导财务和财务流程的功能设计和集成，将 SAP 配置和测试的实际操作与业务和 IT 团队之间的协调结合起来。 \n \n 领导整个 R2R 工作流中 SAP S/4HANA Finance and Treasury 的功能设计和集成。 \n 配置 SAP 流程、编写功能规范和文档",
+   "cat": "design",
+   "source": "海外在招",
+   "published": "2026-11-29T22:30:49+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "41473e68add3",
+   "title": "Abschlussarbeit zur Wertstromanalysis in der Medienbranche Analysiere die Medienbranche von morgen — Qvest Group GmbH",
+   "desc": "Du stehst kurz vor dem Abschluss deines Studiums und möchtest nicht nur Theorie，sondern echten Praxiseinblick in die Wertströme der Medienindustrie gewinnen？ Als Studierende*r eines medienfokussierten Studiengangs bekommst du bei uns die Chance, genau das zu tun: Du schreibst deine Abschlussarbeit zum Thema Value Chain in der Medienindustrie – und untersuchst dabei die heutige und zukünftige Erlösstruktur von Medienunternehmen entlang der gesamten Wertschöpfungskette。 \n TV verschwindet nicht –",
+   "cat": "web3",
+   "source": "海外在招",
+   "published": "2026-11-29T22:30:48+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": true
+  },
+  {
+   "id": "2123a293c1c7",
+   "title": "Influencer 营销经理 (m/w/d) — Nature Heart NEM GmbH",
+   "desc": "Influencer 营销经理 (m/w/d) \n\n Unbefristet · Vollzeit · 远程 \n\n Gemeinsam für natürliche Gesundheit – von Herz zu Herz \n\n自然之心 (Nature Heart) 是自然工艺和达兰 (Daran) 的天然之心，它的质量是 Nahrungsergänzung keine Kompromisse zulässt。\n\nNature Heart 是一个有影响力的营销者和营销者的合作伙伴。\n\nDafür suchen wir ab sofort einen Influencer Marketing Manager (m/w/d) , der passende Influencer 和 Content Creator identifiziert, langfrist",
+   "cat": "marketing",
+   "source": "海外在招",
+   "published": "2026-11-29T22:30:46+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "e50da91ded08",
+   "title": "技术产品负责人矩阵 (m/f/d) — Famedly GmbH",
+   "desc": "Fmedly 为医疗保健构建安全、开放的通信解决方案。基于 Matrix 协议，我们将医院、医疗机构、护理提供者和健康保险公司（包括作为德国 TI-Messenger 的提供商）连接起来。\n\n 你的角色： \n\n作为 Matrix 技术产品负责人（男/女/女），您拥有我们 Matrix 家庭服务器团队的“方式”和“时间”。您可以将用户需求和规范结合到一个清晰的、按优先级排序的积压工作中，并确保团队可靠地交付一个又一个版本。\n\n 您的 respo",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T22:30:38+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "1892e8fde0e9",
+   "title": "医疗保健产品经理 (m/w/d) — Famedly GmbH",
+   "desc": "Famedly 为医疗保健开发安全、开放的通信解决方案。基于 Matrix 协议，我们将诊所、诊所、护理机构和健康保险公司（包括作为 TI Messenger 的提供商）联网。我们在一个对数据保护和互操作性有很高要求的受监管环境中工作，解决德国医疗保健系统中每天都引人注目的问题：仍然通过传真、电话和纸张进行通信。\n\n 你的 Rol",
+   "cat": "design",
+   "source": "海外在招",
+   "published": "2026-11-29T22:30:38+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "4e69580a8b29",
+   "title": "[提供] 适用于 Node.js 的廉价 VPS 托管和部署， Python、Next.js、Docker 应用程序和私人游戏服务器",
+   "desc": "[已删除]",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T22:28:25+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "693b79028292",
+   "title": "Instagram 婚礼视频编辑 ~ 2 分钟",
+   "desc": "嗨，我不确定这是正确的 Reddit 子版块，但我正在寻找有人将我的婚礼视频编辑为“酷”的 Instagram 视频。我想要的片段视频只有 5 分钟左右，但它只是很多 b 卷，我并不是真的想在 insta 上发布。我会支付合理的价格。谢谢！",
+   "cat": "design",
+   "source": "海外在招",
+   "published": "2026-11-29T22:23:27+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "05f2d1a3fe69",
+   "title": "Copilot–Dataverse 聊天机器人集成",
+   "desc": "我正在推出一个生产级的 Microsoft Copilot Studio 聊天代理，需要一位能够帮助",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-29T22:09:25+00:00",
+   "salary": "USD 600 - 1000",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "d6ba273fcb5e",
+   "title": "远程全栈开发人员 (Java/React) – 德语) — PROSTAFF Schweiz GmbH",
+   "desc": "的专家。对于现代技术驱动的环境中具有挑战性的项目，我们正在寻找一位经验丰富、专注于 Java 后端的高级全栈开发人员。您在一个以远程为主的国际开发团队中工作，并积极参与复杂软件解决方案的开发、集成和进一步开发。 \n \n 使用 Java（最好是 Spring Boot）开发和进一步开发可扩展的后端服务 \n \n 构想与实施",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T22:00:52+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "5877cbff4c2c",
+   "title": "远程 Adobe AEM Forms 开发人员 (德语) — PROSTAFF Schweiz GmbH",
+   "desc": "对于我们的客户（一家保险行业的领先公司），我们正在寻找经验丰富的 Adob​​e AEM Forms 开发人员/工程师来进一步开发关键业务电子表格平台并使其现代化。 \n 重点是用现代、可扩展且易于维护的架构替换现有的基于 Java EE 的流程引擎。该平台接管了核心功能，例如处理数字表格、数据预填充、PDF 生成、e-",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T22:00:52+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "1336ca1449c1",
+   "title": "动画师（游戏和动作匹配） — Techtive Games GmbH",
+   "desc": "我们正在寻找一位动画师加入我们的团队，因为我们正在全面制作我们的首张游戏 Ardem，这是一款使用虚幻引擎 5 开发的开放世界生存游戏。在这个角色中，您的重点是让 Ardem 的角色像真人一样移动，让僵尸像以前一样移动。我们追求基于 Epic 的游戏动画示例项目 (GASP) 和动作匹配的基础、自然、逼真的动画。您不会从头开始为所有内容制作动画：工作的很大一部分是",
+   "cat": "design",
+   "source": "海外在招",
+   "published": "2026-11-29T22:00:47+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "c49d42e87b5d",
+   "title": "API 倡导者 — SchemeServe有限",
+   "desc": "团队：Wunderwriting\n\n 重点：API、人工智能、集成和客户体验\n\n 薪资：24,000英镑以上\n\n 完全远程 \n\n 关于角色 \n\n我们正在寻找热爱 API、人工智能、vibe 编码的人，最重要的是，热爱人才。\n\n作为我们的 API 倡导者，您将成为我们 API 的友好、热情的代言人，帮助客户和第三方工程师利用我们的技术打造辉煌的产品。\n\n您将在我们的客户、外部集成合作伙伴和内部工程团队的交汇处工作，ma",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T22:00:43+00:00",
+   "salary": "£24,000",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "f1a69cdec57c",
+   "title": "[招聘]需要在美国拥有解锁的 eSIM 手机的人员进行 20 分钟的快速测试（24 美元）",
+   "desc": "[已删除]",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-29T21:27:43+00:00",
+   "salary": "$24",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "d62c79531f24",
+   "title": "寻找可以免费编辑我的 Roblox YouTube 视频的视频编辑器。",
+   "desc": "",
+   "cat": "design",
+   "source": "海外在招",
+   "published": "2026-11-29T21:24:39+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "c2d6529d7f87",
+   "title": "[报价]我将完成您的小型数字任务，起价为 1 美元",
+   "desc": "大家好！\n\n我是一名软件工程师，在人工智能、编程、自动化和数字内容创建方面拥有丰富的经验。\n\n我今天提供价格实惠、快速的数字服务：\n\n* 图像编辑和背景去除\n* 照片增强\n* YouTube 缩略图\n* 小编程任务\n* Python脚本和自动化\n* 网站错误修复\n\n价格从 1 美元起，具体取决于任务。\n\n可立即工作并当天交货。请在下面评论或提出您的要求。",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T21:16:02+00:00",
+   "salary": "$1",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "6e238dd1a934",
+   "title": "[招聘]短视频编辑器（Reels / TikTok / Shorts） - 每月 264 英镑 / 336 美元（重复）",
+   "desc": "[已删除]",
+   "cat": "design",
+   "source": "海外在招",
+   "published": "2026-11-29T21:01:06+00:00",
+   "salary": "£264",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "7589cf573c47",
+   "title": "[任务] 使用您的 ID 为我创建一个经过验证的克劳德代码帐户。",
+   "desc": "[已删除]",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-29T20:59:19+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "b71b3e5dad6b",
+   "title": "Turner & Townsend：风险经理 - 航空 - 建筑",
+   "desc": "总部：美国全美国\n\n 公司简介 Turner & Townsend 是一家全球专业服务公司，在 60 多个国家/地区拥有超过 22,000 名员工。  我们与房地产、基础设施、能源和自然资源领域的客户合作，共同转型，交付改善人们生活的成果。通过合作，我们能够将挑战转化为机遇，将复杂性转化为解决方案，从而交付世界上最具影响力的项目和计划。",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-29T20:40:50+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "91f55926fa18",
+   "title": "[招聘] Instagram 的旅行和生活方式卷轴编辑",
+   "desc": "",
+   "cat": "design",
+   "source": "海外在招",
+   "published": "2026-11-29T20:38:03+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "e4079954ef23",
+   "title": "Telefonist/in — St. Publius Corporate Services Limited",
+   "desc": "您的电话任务 作为 St. Publius Corporate Services Limited 的电话接线员，您将接听德语客户的来电并有针对性地转接。您将处理有关我们的初创和行政服务的初步询问，并协调税务局国际团队的询问。您所携带的物品： 您能够流利地使用德语书写和口语，并喜欢与客户进行电话联系。关于您的工作方式",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-29T20:30:55+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "62319afd82c7",
+   "title": "[招聘] 让我成为一个经过验证的克劳德代码帐户",
+   "desc": "报出你的价格。使用您的 ID 进行验证，并允许我访问您使用的电子邮件",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-29T20:28:47+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "77c8dfa0e344",
+   "title": "[报价] 定制 10 秒语音卡通贺卡，上面有您朋友或同事的名字和笑话，价格为 2 美元",
+   "desc": "[已删除]",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-29T20:15:45+00:00",
+   "salary": "$2",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "b1fe379b2851",
+   "title": "[招聘] Telegram 外展和社区专家（远程）– 12 美元/小时",
+   "desc": "[已删除]",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-29T20:06:00+00:00",
+   "salary": "$12/hr",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "bc7177418597",
+   "title": "Turner & Townsend：项目行政办公室工程师",
+   "desc": "总部：美国全美国\n\n 公司简介 Turner & Townsend 是一家全球专业服务公司，在 60 多个国家/地区拥有超过 22,000 名员工。  我们与房地产、基础设施、能源和自然资源领域的客户合作，共同转型，交付改善人们生活的成果。通过合作，我们能够将挑战转化为机遇，将复杂性转化为成功，从而交付世界上最具影响力的项目和计划",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T20:00:50+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "bff6aaab41e3",
+   "title": "人才和招聘实习 — SyncVR Medical B.V. / GmbH / ApS / Ltd.",
+   "desc": "我们正在寻找一位雄心勃勃的人才和招聘实习生，为我们的团队招募最优秀的人才！ SyncVR Medical 的使命是通过虚拟/增强现实改善医疗保健。您想帮助建立一支对世界各地患者和医疗保健专业人员的生活产生影响的团队吗？您想在我们的实践型、疯狂创意和充满激情的团队中工作吗？让我们滚吧！ \n 任务 \n 您的目标是在 3 个月内获得 100 名求职者参加我们的史诗般的公开招聘会",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-29T20:00:38+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
   {
    "id": "3dfbf542c1f7",
    "title": "[招聘] 远程短视频编辑器和社交媒体经理 |每月 5,000 卢比的基础 + 性能提升",
@@ -58,34 +542,12 @@
    "web3": false
   },
   {
-   "id": "391863d61048",
-   "title": "CCTV 对话转录",
-   "desc": "我需要一份在闭路电视上捕获的两个人之间的对话的书面记录。语言 invo",
-   "cat": "data",
-   "source": "海外在招",
-   "published": "2026-11-29T18:57:47+00:00",
-   "salary": "USD 480 - 1200",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "c5317182e6a6",
-   "title": "高级交付主管 - DACH — Camunda",
-   "desc": "Camunda 是用于代理编排的企业平台，使组织能够跨复杂的端到端业务流程协调 AI 代理、人员和系统。凭借内置的治理、可审计性和人工监督，Camunda 为企业提供了将人工智能从试点转向生产所需的控制——安全且大规模。 Camunda 受到全球 700 多家组织（包括美国十大银行中的 9 家）的信赖，帮助企业提高运营效率、加快交付速度",
+   "id": "a31e7d48a13a",
+   "title": "3 自由研究员 — PAVE Insight Ltd",
+   "desc": "PAVE Insight 是一家市场情报公司，专注于互联移动行业内的车队远程信息处理。我们提供有关远程信息处理提供商和产品的数据和见解，以车辆登记和车辆保有数据为基础，以便产品、战略和销售团队可以对竞争对手进行基准测试、确定市场规模，并根据一致的分类法跟踪采用趋势。我们的覆盖范围支持从竞争基准和市场规模到销售支持和投资指导的用例 f",
    "cat": "tech",
    "source": "海外在招",
-   "published": "2026-11-29T18:40:13+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": false
-  },
-  {
-   "id": "ce6c1fc54183",
-   "title": "企业客户经理 III - 阿联酋 — Camunda",
-   "desc": "Camunda 是用于代理编排的企业平台，使组织能够跨复杂的端到端业务流程协调 AI 代理、人员和系统。凭借内置的治理、可审计性和人工监督，Camunda 为企业提供了将人工智能从试点转向生产所需的控制——安全且大规模。 Camunda 受到全球 700 多家组织（包括美国十大银行中的 9 家）的信赖，帮助企业提高运营效率、加快交付速度",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-29T18:40:13+00:00",
+   "published": "2026-11-29T19:00:47+00:00",
    "salary": "",
    "remote": true,
    "web3": false
@@ -168,6 +630,17 @@
    "web3": false
   },
   {
+   "id": "c8740c3b5253",
+   "title": "[招聘] 入门级 YouTube 编辑（简单 CapCut / 剪纸组装）",
+   "desc": "[已删除]",
+   "cat": "writing",
+   "source": "海外在招",
+   "published": "2026-11-29T18:15:20+00:00",
+   "salary": "",
+   "remote": false,
+   "web3": false
+  },
+  {
    "id": "c862c4d47fd3",
    "title": "编辑继承人",
    "desc": "Bro 我需要一个视频编辑器及其长视频 makbang 视频我无法编辑，因为我不是编辑器所以我想要他的编辑器 \n\n 请🥺",
@@ -176,6 +649,28 @@
    "published": "2026-11-29T18:15:06+00:00",
    "salary": "",
    "remote": false,
+   "web3": false
+  },
+  {
+   "id": "739a10af2114",
+   "title": "[招聘] 数字营销和创意内容 — 帮助打造创意新兴美术和健康品牌（远程、付费自由职业者）",
+   "desc": "[已删除]",
+   "cat": "marketing",
+   "source": "海外在招",
+   "published": "2026-11-29T18:09:20+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "db6aedadd11a",
+   "title": "[招聘] 社交媒体和外展经理 |远程、全球 |兼职，每周 4-6 小时 | $12-16/小时 + 佣金",
+   "desc": "嗨，我是 Maher，小型软件工作室 Fluxera 的创始人之一。我们为客户构建自己的 iPhone 和 Android 应用程序（隐私工具、通知历史记录应用程序、虚拟宠物游戏）和软件。现在我们正在招聘第一位营销人员。\n\n你会做什么\n\n\\- 设置和运行我们的 Instagram、TikTok 和 YouTube：有关我们的应用程序、我们如何构建以及我们发布什么的有机内容 \n\\- 通过电子邮件联系需要应用程序、软件或自动化的公司：跟进、与我们拨打电话、跟踪 e",
+   "cat": "marketing",
+   "source": "海外在招",
+   "published": "2026-11-29T18:05:30+00:00",
+   "salary": "$12-16/hr",
+   "remote": true,
    "web3": false
   },
   {
@@ -223,17 +718,6 @@
    "web3": false
   },
   {
-   "id": "3ee35563bdb7",
-   "title": "高级对话人工智能工程师 (gn) - 语音和聊天代理 — Projekt 3T GmbH",
-   "desc": "100% 远程可能 您是否想构建能够在您最擅长的地方通过电话和聊天进行真实客户对话的 AI 代理？然后继续阅读。我们的客户是德国最大的金融服务提供商之一，我们正在尽快寻找一位经验丰富的高级会话人工智能工程师 (gn)。几十年来，该公司一直是行业内的知名品牌之一，为数百万客户提供服务。生成 K",
-   "cat": "web3",
-   "source": "海外在招",
-   "published": "2026-11-29T17:30:45+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": true
-  },
-  {
    "id": "a0a1a5973af8",
    "title": "[招聘] 远程内容编辑和事实检查员（美国/加拿大） - $0.1/字",
    "desc": "[已删除]",
@@ -242,6 +726,28 @@
    "published": "2026-11-29T17:26:20+00:00",
    "salary": "$0.1",
    "remote": true,
+   "web3": false
+  },
+  {
+   "id": "b5df878192f1",
+   "title": "[招聘] 2 件 T 恤设计的艺术家（YouTube 频道商品），每件 80 美元",
+   "desc": " 我运营着一个摇滚/金属 YouTube 频道，并且正在推出一条商品系列。我正在寻找一位艺术家来开始设计 **2 件原创 T 恤**。\n\n* **付费：** 每个设计 80 美元，包含商业权利并归艺术家所有\n* **付款：** 一旦我选择设计，请先发送概念或草图\n* **艺术：** 100%手工制作，无AI\n* **风格：** 大胆，适合商品，可以包括我们的角色头像\n* **文件：** 透明 PNG，4500x5400 像素，300 DPI\n* 联系",
+   "cat": "design",
+   "source": "海外在招",
+   "published": "2026-11-29T17:21:16+00:00",
+   "salary": "$80",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "4fba1648ab43",
+   "title": "[招聘] ORM 和审查管理专家（金融科技）",
+   "desc": "[已删除]",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-29T17:11:02+00:00",
+   "salary": "",
+   "remote": false,
    "web3": false
   },
   {
@@ -274,6 +780,17 @@
    "source": "海外在招",
    "published": "2026-11-29T16:48:39+00:00",
    "salary": "USD 600 - 1000",
+   "remote": false,
+   "web3": false
+  },
+  {
+   "id": "1c09c258d974",
+   "title": "[招聘] 我需要一些 Gempak Starz Infinite Challenge 漫画版本翻译成英文",
+   "desc": "[已删除]",
+   "cat": "writing",
+   "source": "海外在招",
+   "published": "2026-11-29T16:47:59+00:00",
+   "salary": "",
    "remote": false,
    "web3": false
   },
@@ -311,14 +828,14 @@
    "web3": false
   },
   {
-   "id": "e96d8ead682a",
-   "title": "Vertriebsdirektor / 高级销售经理（w/m/d）im Bereich Factoring — V-HEAL GmbH",
-   "desc": "对于我们的客户，一家现代化的、全国性的、活跃的特殊信贷机构，已经发展了 50 年，我们正在尽快寻找保理行业的销售总监/高级销售经理（f/m/d）。任务 承担您所在地区的销售责任 获取保理领域的新客户和建议 支持现有客户 维护和扩大合作及推荐伙伴 扩大您所在地区的创业网络",
+   "id": "1fa4dc271a7c",
+   "title": "招聘] 自动化开发人员拥有 7 年经验，经历了一段艰难的时期，以非常低的速度快速完成工作 | 32 美元起",
+   "desc": "[已删除]",
    "cat": "misc",
    "source": "海外在招",
-   "published": "2026-11-29T16:31:06+00:00",
-   "salary": "",
-   "remote": true,
+   "published": "2026-11-29T16:40:04+00:00",
+   "salary": "$32",
+   "remote": false,
    "web3": false
   },
   {
@@ -356,7 +873,7 @@
   },
   {
    "id": "9721817ebb7b",
-   "title": "[任务] X 社交媒体管理器（memes）",
+   "title": "[任务] X 社交媒体经理（memes）",
    "desc": "大家好，\n\n我正在寻找一个人来管理我的 X/Twitter 页面，这是一个 meme/gimmick 页面，发布来自 4chan 的绿色文本和其他类似的有趣内容。我聘用的人必须具备一定的 Greentexts 和 Twitter 知识，并且乐于单独工作。每天寻找 6 个帖子，这些帖子将安排在 Buffer 上，我将为您的团队提供访问权限。使用您选择的加密货币每月支付。每月 60 美元。请提供您的经验以及为什么要这样做:)",
    "cat": "web3",
    "source": "海外在招",
@@ -410,14 +927,14 @@
    "web3": false
   },
   {
-   "id": "714f90fb978d",
-   "title": "首席运营官 (COO) (m/w/d) — Weiler Consult GmbH",
-   "desc": "您管理一家专业 BI 咨询公司的运营业务。您在团队中制定明确的职责，主动规划能力，并确保良好的工作转化为可靠的客户成果和有利可图的项目。您与创始人 Steffen Weiler 一起将公司战略转化为实施。关于 Weiler Consult 我们帮助中型公司使用 Power BI 创建可靠的数据和更好的决策。我们的标准范围从 saub",
+   "id": "e81c8ffe8e27",
+   "title": "[招聘]寻找一名美国居民录制简短的镜头声明视频",
+   "desc": "[已删除]",
    "cat": "misc",
    "source": "海外在招",
-   "published": "2026-11-29T15:01:08+00:00",
+   "published": "2026-11-29T14:54:35+00:00",
    "salary": "",
-   "remote": true,
+   "remote": false,
    "web3": false
   },
   {
@@ -487,6 +1004,28 @@
    "web3": false
   },
   {
+   "id": "5eb0030ecd84",
+   "title": "[招聘]潜在客户发掘 + 销售 - 云和网络代理 - WFH",
+   "desc": "时我会发送频道​\n\n嘿！我是 DAROS (daros.in) 的联合创始人，这是一家云和网络机构。\n\n我们帮助全球客户（印度/美国/英国/阿联酋）：\n\n\\- 云成本优化（AWS、GCP、Azure、DigitalOcean）- 节省高达 60%\n\n\\- 云迁移和设置\n\n\\- 云安全和 DevOps\n\n\\- 网页开发/网站建设\n\n\\- 入门计划 79 美元/月\n\n寻找负责潜在客户发掘+销售的人员。在家工作，每天 2-3 小时。多个职位空缺 - 任何人都可以申请。\n\n你的工作：\n\n1. 每天查找 20 家来自印度的初创公司/企业/",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T14:31:27+00:00",
+   "salary": "$79/mo",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "f06215ea7e65",
+   "title": "[招聘] 潜在客户发掘 + 销售 - 云和网络代理 - 每个客户利润高达 25% - 远程",
+   "desc": "[已删除]",
+   "cat": "misc",
+   "source": "海外在招",
+   "published": "2026-11-29T14:21:51+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
    "id": "7fba9e49a3c8",
    "title": "[提供] 西班牙语母语会话练习（聊天或语音/电话）- 经济实惠的小时费率。",
    "desc": "[已删除]",
@@ -520,6 +1059,17 @@
    "web3": false
   },
   {
+   "id": "d67d8f470d80",
+   "title": "[招聘]寻找有人帮助在我的 Letterboxd 上挑选最好看的电影海报 — 12 美元",
+   "desc": "我正在寻找有人浏览我的 Letterboxd 帐户并帮助我挑选最具视觉吸引力的电影海报。\n\n基本上，我希望有审美眼光的人浏览我的电影并选择他们认为最好看的海报。我主要对构图、色彩、艺术作品、版式和整体呈现等感兴趣。\n\n我不一定要寻找最著名或标志性的海报，只是寻找那些看起来最好看的海报。\n\n这是一个相当简单的 jo",
+   "cat": "design",
+   "source": "海外在招",
+   "published": "2026-11-29T13:49:01+00:00",
+   "salary": "$12",
+   "remote": false,
+   "web3": false
+  },
+  {
    "id": "e6c4870253ec",
    "title": "[任务] 寻找社交媒体研究助理 – 4 美元基本工资 + 奖金",
    "desc": "[已删除]",
@@ -528,50 +1078,6 @@
    "published": "2026-11-29T13:38:49+00:00",
    "salary": "$4",
    "remote": false,
-   "web3": false
-  },
-  {
-   "id": "a1f28c997b90",
-   "title": "简单现代标志设计 -- 2",
-   "desc": "我正在寻找一位才华横溢的设计师，他可以创建一个干净、现代的标志来放置我的业务",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-29T13:31:29+00:00",
-   "salary": "USD 8 - 24",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "576adf22df11",
-   "title": "简单现代标志设计",
-   "desc": "我正在寻找一位才华横溢的设计师，他可以创建一个干净、现代的标志来放置我的业务",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-29T13:31:29+00:00",
-   "salary": "USD 8 - 24",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "eafb2c39ff70",
-   "title": "简单现代标志设计 -- 3",
-   "desc": "我正在寻找一位才华横溢的设计师，他可以创建一个干净、现代的标志来放置我的业务",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-29T13:31:28+00:00",
-   "salary": "USD 8 - 24",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "78300f7d6c92",
-   "title": "数据与业务分析师 – Agrarberatung (m/w/d) — Claudius Wurth Agrarberatung",
-   "desc": "职位描述 数据和业务分析师 - Agrarberatung（男/女/女） 公司：Claudius Wurth Agrarberatung GmbH\n\n 就业范围：全职或兼职\n 领域：管理咨询、控制和数字化 我们是谁 我们是一家专门为农业企业提供管理咨询的公司。我们支持农业企业家的经济和战略决策、投资、农场收购及其业务的可持续进一步发展",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-29T13:30:55+00:00",
-   "salary": "",
-   "remote": true,
    "web3": false
   },
   {
@@ -616,39 +1122,6 @@
    "published": "2026-11-29T12:55:25+00:00",
    "salary": "USD 600 - 1000",
    "remote": false,
-   "web3": false
-  },
-  {
-   "id": "fd71f09d35a9",
-   "title": "AI 解决方案架构师 (m/w/d) — virtual7 GmbH",
-   "desc": "作为IT服务提供商，我们推动公共部门的数字化，为德国数百万人创造真正的附加值。我们可以把很多事情做得很好，但不是所有事情。这就是为什么我们一直在寻找希望用自己的想法、技能和承诺带来改变的新同事。你感觉受到重视了吗？然后让您的世界变得更美好，并成为我们环境、运输和能源客户集群的一部分。作为 AI Sol，你的使命",
-   "cat": "web3",
-   "source": "海外在招",
-   "published": "2026-11-29T12:51:32+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": true
-  },
-  {
-   "id": "6bb5af427145",
-   "title": "高级 Oracle 数据工程师 (m/w/d) — virtual7 GmbH",
-   "desc": "作为 IT 服务提供商，我们推动公共部门的数字化，并为德国数百万人创造真正的附加值。我们可以把很多事情做得很好，但不是所有事情。这就是为什么我们一直在寻找希望用自己的想法、技能和承诺带来改变的新同事。你感觉受到重视了吗？然后让您的世界变得更美好，并成为我们客户集群财务的一部分。您的使命 作为高级 Oracle 数据工程师（男/女/女",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-29T12:51:32+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": false
-  },
-  {
-   "id": "cf94f0405b6b",
-   "title": "检测和安全自动化工程师 (m/w/d) — virtual7 GmbH",
-   "desc": "在 virtual7，我们将我们的技术专业知识与对客户需求的深刻理解结合起来。通过量身定制的解决方案，我们为公共管理领域的框架合同合作伙伴创造了真正的附加值。我们目前正在为我们的一位客户寻找一名检测与安全自动化工程师（男/女/女）。项目地点：波恩 期间：2027年2月1日至2027年6月30日 工作组合：90天远程/10天现场 重要提示：仅在波恩进行远程任务",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-29T12:51:32+00:00",
-   "salary": "",
-   "remote": true,
    "web3": false
   },
   {
@@ -940,7 +1413,7 @@
   {
    "id": "7fedba829faf",
    "title": "员工人工智能工程师",
-   "desc": "构建下一步。 \n 在 Nextiva，我们专注于一个使命：在与客户互动时提供更好的业务成果。我们的人工智能原生操作系统 NEXT 将对话、人员和人工智能结合在一起，以改变企业联系和发展的方式。 \n 我们行动迅速，负责交付成果，并对可能性保持好奇。人工智能是我们工作方式的一部分，帮助我们更快地解决问题并为客户创造更好的体验。在这里，你将并肩工作",
+   "desc": "构建下一步。 \n 在 Nextiva，我们专注于一个使命：在与客户互动时提供更好的业务成果。我们的人工智能原生操作系统 NEXT 将对话、人员和人工智能结合在一起，以改变企业联系和发展的方式。 \n 我们行动迅速，负责交付成果，并对可能性保持好奇。人工智能是我们工作方式的一部分，帮助我们更快地解决问题并为客户创造更好的体验。在这里，您将与",
    "cat": "tech",
    "source": "海外在招",
    "published": "2026-11-29T09:48:38+00:00",
@@ -1010,17 +1483,6 @@
    "cat": "tech",
    "source": "海外在招",
    "published": "2026-11-29T09:48:23+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": false
-  },
-  {
-   "id": "a918c1193b9d",
-   "title": "高级数据科学家 – Duck Duck Go",
-   "desc": "我们是谁，您好，我们是 DuckDuckGo，一家在线保护公司和由 400 多人组成的远程优先团队，其使命是提高在线信任标准。我们成立于 2008 年，自 2014 年开始盈利，年收入达数亿美元，数百万人使用我们的 Mac、Windows、iOS 和 Android 浏览器、我们的搜索引擎和 DuckDuckGo 订阅。我们还提供私有、有用和可选的 AI，包括 Duck.ai，它可以让您与 ChatGPT、Claude 和其他 AI 私下聊天，a",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-29T09:40:20+00:00",
    "salary": "",
    "remote": true,
    "web3": false
@@ -1499,17 +1961,6 @@
    "web3": false
   },
   {
-   "id": "efd8c3e0609c",
-   "title": "高级产品工程师，IMS（男女皆宜）— 分销技术",
-   "desc": "关于我们\nDistribution 是世界领先的地面交通市场，让旅行者可以无缝地在线访问地面交通，从搜索到购票。我们建立了一个尖端的 B2B 技术平台，将 70 多个国家/地区的巴士、铁路和渡轮运营商与最大的在线零售商（包括 Google 地图和 Booking.com）连接起来。我们正在塑造旅行的未来，并建立全球最大的运输提供商和零售商网络。发展到 10",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-29T06:31:14+00:00",
-   "salary": "$64",
-   "remote": true,
-   "web3": false
-  },
-  {
    "id": "b40aba2c54f1",
    "title": "研发财务总监",
    "desc": "关于 Juniper Square 相匹配的规模 \n 私募市场是全球金融中最大、最复杂、服务最匮乏的领域之一。我们 Juniper Square 的使命是释放他们的全部潜力。我们是 2,300 多名全科医生信赖的运营合作伙伴，将技术、数据和资金管理服务统一到一个平台中，帮助全科医生更快地行动、做出更好的决策并精确扩展。我们的管理资金超过 240B+，平台上有超过 700,000 个 LP，我们已经建立了符合 ",
@@ -1609,34 +2060,12 @@
    "web3": true
   },
   {
-   "id": "927571f35946",
-   "title": "精算经理",
-   "desc": "我们正在寻找一位积极进取的精算领导者，他准备好领导一支才华横溢的团队，同时打造市场上最具创新性的汽车保险！这一角色至关重要，因为我们加速了产品在新州的增长，并通过尖端机器学习扩展了我们的分析能力。 \n 您将带头开发和实施我们的汽车产品的高级定价模型，管理费率水平，并将精算纪律引入 Lemonade 的各个方面 - distri",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-29T06:10:57+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": false
-  },
-  {
    "id": "993e1a13cb28",
    "title": "中西部合作伙伴业务经理",
    "desc": "加入为人工智能时代构建遥测基础设施的公司。在 Cribl，我们与许多全球最大企业（包括一半的财富 100 强企业）的 IT 和安全团队合作，以弥合人工智能雄心与基础设施现实之间的差距。作为遥测人工智能平台，我们为客户提供选择、控制和灵活性，以管理和分析人类和代理的遥测数据，以便他们可以构建下一步。 \n 我们是发展最快的私人公司之一",
    "cat": "misc",
    "source": "海外在招",
    "published": "2026-11-29T06:10:55+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": false
-  },
-  {
-   "id": "7d7dd46c5387",
-   "title": "SIU 调查员，汽车索赔",
-   "desc": "您申请的是什么 \n 我们正在寻找一位经验丰富的汽车索赔 SIU 调查员，以帮助保护诚实的保单持有人并防止复杂的欺诈网络利用系统，同时确保合法索赔快速进展。您将在关键时刻加入我们的索赔团队，随着我们扩展到佛罗里达州等关键市场，并不断突破现代欺诈检测的界限，为高风险文件提供专业的调查专业知识。 \n 我们相信三件事很重要",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-29T06:10:53+00:00",
    "salary": "",
    "remote": true,
    "web3": false
@@ -1673,17 +2102,6 @@
    "salary": "",
    "remote": true,
    "web3": true
-  },
-  {
-   "id": "b0b066f23635",
-   "title": "Sr。合规分析师",
-   "desc": "我们正在寻找一名高级合规分析师，以帮助在 Lemonade 不断增长的财产和意外伤害保险产品组合中建立和加强合规流程。您将加入我们的合规团队，为领导者提供支持，并与保险运营和产品部门合作，监控现有流程，建立新流程，并确保我们在汽车、房屋、租赁和宠物领域合规运营——在日益复杂的州监管环境中。该职位需要有组织性的人",
-   "cat": "writing",
-   "source": "海外在招",
-   "published": "2026-11-29T06:10:22+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": false
   },
   {
    "id": "621a2d11c1e6",
@@ -1829,6 +2247,17 @@
    "web3": true
   },
   {
+   "id": "2d3d445feb38",
+   "title": "首席专业销售工程师 - 英国",
+   "desc": "Zscaler（纳斯达克股票代码：ZS）可以加速数字化转型，让客户变得更加敏捷、高效、有弹性和安全。 Zscaler 零信任交换平台通过安全连接任何位置的用户、设备和应用程序，保护成千上万的客户免受网络攻击和数据丢失。基于 SASE 的零信任交换分布在全球 200 多个公共数据中心和数千个边缘私有站点，是世界上最大的内联云安全平台。 \n 我们相信",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T05:54:46+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
    "id": "1d10ddf96cbd",
    "title": "TIL一些开发人员通过帮助其他开发人员完成他们的项目来赚钱。你如何进入这个领域？",
    "desc": "不久前，我与一位高级开发人员一起从事一个自由项目，我发现他通过帮助其他开发人员完成项目的特定部分来赚取额外的钱。\n\n基本上，当有人遇到复杂的问题，缺乏特定领域的经验，或者只是需要有人帮助完成任务时，他们就会付钱让他介入。\n\n老实说，我以前从未想过这是一种赚钱的方式。我一直认为自由职业意味着找到需要整个",
@@ -1961,6 +2390,17 @@
    "web3": false
   },
   {
+   "id": "bdea5dd0931f",
+   "title": "Principal后端架构师 — Rust 和分布式系统 — Travoom",
+   "desc": "Company 描述 首席后端架构师 – Rust 和分布式系统 1. 我们正在构建的 OleOle 正在构建一个全球足球超级应用程序，它将社交网络、微博、短视频、私人消息、语音和视频通话、实时足球比分、实时翻译、数字钱包、支付和第三方小程序生态系统整合到一个平台中。我们的目标是建立一个能够支持数亿人的全球可扩展平台",
+   "cat": "web3",
+   "source": "海外在招",
+   "published": "2026-11-29T02:00:51+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": true
+  },
+  {
    "id": "10c83d47f691",
    "title": "[招聘]初级人力资源助理（完全远程），$14/小时",
    "desc": "我们正在寻找一位积极主动、有组织性且注重细节的个人加入其团队，担任**初级人力资源助理**。\n\n对于初级人力资源专业人士或在人力资源、招聘或管理方面具有基本经验并希望在人力资源领域发展的人士来说，这是一个绝佳的机会。\n\n**工作安排：** 完全远程 \n**地点资格：** 向国际上合格的申请人开放，无论居住在哪个国家。\n\n**主要职责**\n\n成功",
@@ -1981,6 +2421,61 @@
    "salary": "$4",
    "remote": false,
    "web3": true
+  },
+  {
+   "id": "66fe1d06ed29",
+   "title": " 胃肠病学专业代表 - 亚拉巴马州莫比尔 — AbbVie",
+   "desc": " 公司简介 关于艾伯维 艾伯维 (AbbVie) 的使命是发现和提供创新药物和解决方案，解决当今严重的健康问题并应对未来的医疗挑战。我们努力在免疫学、肿瘤学和神经科学等几个关键治疗领域以及艾尔建美学产品组合中的产品和服务对人们的生活产生显着影响。有关艾伯维 (AbbVie) 的更多信息，请访问我们的网站。关注 L",
+   "cat": "marketing",
+   "source": "海外在招",
+   "published": "2026-11-29T01:40:44+00:00",
+   "salary": "$ 62800 - 154000",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "d05bf0074e5e",
+   "title": " 偏头痛专业代表 - 纽约州布鲁克林北部 — AbbVie",
+   "desc": " 公司简介 关于艾伯维 艾伯维 (AbbVie) 的使命是发现和提供创新药物和解决方案，解决当今严重的健康问题并应对未来的医疗挑战。我们努力在免疫学、肿瘤学和神经科学等几个关键治疗领域以及艾尔建美学产品组合中的产品和服务对人们的生活产生显着影响。有关艾伯维 (AbbVie) 的更多信息，请访问我们的网站。关注 L",
+   "cat": "marketing",
+   "source": "海外在招",
+   "published": "2026-11-29T01:20:41+00:00",
+   "salary": "$ 62800 - 154000",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "955fed339479",
+   "title": " 泌尿科、肿瘤科和妇科专业代表 - 洛杉矶，南卡罗来纳州 — AbbVie",
+   "desc": " 公司简介 关于艾伯维 艾伯维 (AbbVie) 的使命是发现和提供创新药物和解决方案，解决当今严重的健康问题并应对未来的医疗挑战。我们努力在免疫学、肿瘤学和神经科学等几个关键治疗领域以及艾尔建美学产品组合中的产品和服务对人们的生活产生显着影响。有关艾伯维 (AbbVie) 的更多信息，请访问我们的网站。关注 L",
+   "cat": "marketing",
+   "source": "海外在招",
+   "published": "2026-11-29T01:00:50+00:00",
+   "salary": "$ 62800 - 154000",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "4825a7ca04d1",
+   "title": " 高级产品设计师 - 旅游与酒店 — Truelogic Software",
+   "desc": "关于 Truelogic 在 Truelogic，我们是一家领先的近岸员工扩充服务提供商，总部位于纽约。二十多年来，我们一直为各种规模的公司（从创新型初创公司到行业领导者）提供顶级技术解决方案，帮助他们实现数字化转型目标。我们的团队由 600 多名高技能技术专业人士组成，总部位于拉丁美洲，通过与美国公司合作开展最具影响力的项目来推动数字颠覆。瓦",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T00:40:38+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
+  },
+  {
+   "id": "abb1480ca3ef",
+   "title": "Senior全栈工程师 (React/Next.js) - 媒体制作 — Truelogic Software",
+   "desc": "关于 Truelogic 在 Truelogic，我们是一家领先的近岸员工扩充服务提供商，总部位于纽约。二十多年来，我们一直为各种规模的公司（从创新型初创公司到行业领导者）提供顶级技术解决方案，帮助他们实现数字化转型目标。我们的团队由 600 多名高技能技术专业人士组成，总部位于拉丁美洲，通过与美国公司合作开展最具影响力的项目来推动数字颠覆。瓦",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T00:20:38+00:00",
+   "salary": "",
+   "remote": true,
+   "web3": false
   },
   {
    "id": "a166a832c3ab",
@@ -2013,6 +2508,17 @@
    "published": "2026-11-29T00:06:20+00:00",
    "salary": "",
    "remote": false,
+   "web3": false
+  },
+  {
+   "id": "755cbec57bba",
+   "title": "高级全栈工程师 (Python/React) - 广告 — Truelogic Software",
+   "desc": "关于 Truelogic 在 Truelogic，我们是一家领先的近岸员工扩充服务提供商，总部位于纽约。二十多年来，我们一直为各种规模的公司（从创新型初创公司到行业领导者）提供顶级技术解决方案，帮助他们实现数字化转型目标。我们的团队由 600 多名高技能技术专业人士组成，总部位于拉丁美洲，通过与美国公司合作开展最具影响力的项目来推动数字颠覆。瓦",
+   "cat": "tech",
+   "source": "海外在招",
+   "published": "2026-11-29T00:00:47+00:00",
+   "salary": "",
+   "remote": true,
    "web3": false
   },
   {
@@ -2775,17 +3281,6 @@
    "web3": false
   },
   {
-   "id": "32cb5426ba60",
-   "title": "寻找一位艺术家来帮助我们设计运动球衣",
-   "desc": "[已删除]",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-28T11:25:21+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
    "id": "ef6fe496c18f",
    "title": "[优惠] 后端和 DevOps 工程师，价格为 8 美元/小时",
    "desc": "[已删除]",
@@ -2793,17 +3288,6 @@
    "source": "海外在招",
    "published": "2026-11-28T10:43:11+00:00",
    "salary": "$8/hr",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "bfab5227a75e",
-   "title": "[优惠] 我将在 24 小时内修复您的网站速度和移动分数 ($24)",
-   "desc": "[已删除]",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-28T10:34:56+00:00",
-   "salary": "$24",
    "remote": false,
    "web3": false
   },
@@ -2830,28 +3314,6 @@
    "web3": false
   },
   {
-   "id": "aa4c11fd48fa",
-   "title": "[报价] 我将通过 FRAME PERFECT 黑匣子审查您视频中的敏感信息。也适合模拟恐怖。",
-   "desc": "[已删除]",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-28T10:11:10+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "13adc2639482",
-   "title": "[offer] 购买未使用的美观相机胶卷照片。",
-   "desc": "[已删除]",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-28T10:00:58+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
    "id": "f088901cac98",
    "title": "寻找编辑 YouTube AdSense 的 10% ​+ 赞助和促销交易的 10% ​+ 已关闭的高价服务销售的 10%。",
    "desc": "",
@@ -2859,39 +3321,6 @@
    "source": "海外在招",
    "published": "2026-11-28T09:47:49+00:00",
    "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "7c6e66f570c2",
-   "title": "[报价] 我需要工作 - Go/Python",
-   "desc": "肯尼亚后端开发人员和技术作家。\n\nGo 是我的主要语言。我还编写 Python 并使用 PostgreSQL、REST API 和 Docker。\n\n我正在寻找有偿的后端工作，特别是小型、范围明确的任务。\n\n如果您有未完成的后端工作，请将需求、相关代码和任何技术背景发送给我。我可以在您现有的代码库中工作，了解目前的情况如何组合在一起，实施商定的更改，并为您提供工作代码、相关检查和",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-28T09:46:32+00:00",
-   "salary": "$80.",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "57f35b87181c",
-   "title": "[报价] 来源引用简短+干净的表格摘自公开文件 - $24/报告",
-   "desc": "[已删除]",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-28T09:42:46+00:00",
-   "salary": "$24",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "678e2557f24d",
-   "title": "[任务]创建12张定制卡 $8",
-   "desc": "我需要创建 12 个高分辨率 svg。 （标准扑克牌尺寸） \n\n我需要制作一套定制卡片。 （仅限某些牌）我需要 J、Q、K 和 A。 \n\n然而，我需要它们有点定制。我需要把他们脱掉衣服。我需要这些颜色而不是套房。红、蓝、绿、黄。 \n\n（4xJ 4xQ 4xK 4xA） \n\n我会想出我自己的，但它看起来太卡通了。我希望它们看起来非常接近自行车或其他常见的卡片设计。",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-28T08:27:57+00:00",
-   "salary": "$8",
    "remote": false,
    "web3": false
   },
@@ -2916,17 +3345,6 @@
    "salary": "$ 68000 - 88000",
    "remote": true,
    "web3": true
-  },
-  {
-   "id": "4411997a1602",
-   "title": "[OFFER] Excel / Google Sheets 帮助（XLOOKUP、排序、下拉列表、清理）和手动网络研究 – 起价 4 美元",
-   "desc": "[已删除]",
-   "cat": "data",
-   "source": "海外在招",
-   "published": "2026-11-28T07:23:56+00:00",
-   "salary": "$4",
-   "remote": false,
-   "web3": false
   },
   {
    "id": "641155f6ad8f",
@@ -3105,17 +3523,6 @@
    "web3": false
   },
   {
-   "id": "21e9faacc7c5",
-   "title": "[优惠] 拥有 5 年经验的虚拟助理 | 2 美元/小时",
-   "desc": "您好！我拥有 5 年为多个行业的各种客户担任虚拟助理的经验，这使我能够在广泛的领域积累经验。\n\n我可以协助完成多项任务，包括但不限于：\n\n* 设计、开发和维护 WordPress、Shopify 和 Wix 上的网站\n* 创建社交媒体图形、网站资产、宣传材料等。\n* 管理电子表格\n* 进行在线研究\n* 设置和管理 Zapier autom",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-28T04:32:07+00:00",
-   "salary": "$2/hr",
-   "remote": false,
-   "web3": false
-  },
-  {
    "id": "048a18ad3860",
    "title": "商业业务开发经理 - 注射器 — Gerresheimer",
    "desc": "公司描述 Gerresheimer 是一家创新系统和解决方案提供商，致力于药品内包装、给药系统、医疗器械和相关服务，也是全球制药和生物技术行业的战略合作伙伴。职位描述 – 通过在生物制药和",
@@ -3138,17 +3545,6 @@
    "web3": false
   },
   {
-   "id": "33f93fbc742d",
-   "title": "[提供] 我为个人和小型企业构建响应式网站 |起价 12 美元",
-   "desc": "[已删除]",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-28T04:07:25+00:00",
-   "salary": "$12",
-   "remote": false,
-   "web3": false
-  },
-  {
    "id": "4e2f0107c5b9",
    "title": "客户成功高级研究总监 — NielsenIQ",
    "desc": "公司内部寻找新的商机和扩大战略合作伙伴关系，为 Gerresheimer 的预充式注射器产品组合开发和增加北美地区的销售收入。这是一个远程职位，适合目前在美国的候选人。候选人必须身在美国才能被考虑。职位描述 NIQ 正在寻找一位充满活力、富有远见的客户成功高级研究总监，以帮助支持北美品牌咨询团队。该职位需要至少 5-7 年的品牌和广告跟踪经验。理想的候选人将是战略领导者和变革推动者，能够推动创新",
@@ -3157,17 +3553,6 @@
    "published": "2026-11-28T04:00:45+00:00",
    "salary": "",
    "remote": true,
-   "web3": false
-  },
-  {
-   "id": "235cc3a37aa8",
-   "title": "[优惠] 由学生创建的电子商务网站出售 ($36)",
-   "desc": "[已删除]",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-28T03:41:00+00:00",
-   "salary": "$36",
-   "remote": false,
    "web3": false
   },
   {
@@ -3245,17 +3630,6 @@
    "published": "2026-11-28T03:18:15+00:00",
    "salary": "USD 1.6 - 6.4",
    "remote": true,
-   "web3": false
-  },
-  {
-   "id": "d93ac239ed6d",
-   "title": "$8 对于从未使用过 tik tok 的人 [任务]",
-   "desc": "[已删除]",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-28T03:17:15+00:00",
-   "salary": "$8",
-   "remote": false,
    "web3": false
   },
   {
@@ -3347,17 +3721,6 @@
    "web3": false
   },
   {
-   "id": "c3b1c11b1363",
-   "title": "寻找定制海贼王卡片的艺术家！",
-   "desc": "[已删除]",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-28T02:50:21+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
    "id": "221b202e464a",
    "title": "托管高级产品经理 — Paxos",
    "desc": "适用于 Paxos？我们唯一的招聘网站是 paxos.com/careers ，并且我们仅通过@ paxos.com 电子邮件进行招聘。详细信息如下。 \n___ 关于 Paxos 如今的金融基础设施陈旧、昂贵、效率低下且风险很大，所支持的系统排斥的人数多于允许进入的人数。因此，我们正在重建它。我们的使命是通过可靠的方式实现任何资产的即时流动，从而向所有人开放世界金融体系。十多年来，我们已经建立了 bl",
@@ -3388,17 +3751,6 @@
    "published": "2026-11-28T02:00:47+00:00",
    "salary": "$2.8",
    "remote": true,
-   "web3": false
-  },
-  {
-   "id": "4d0c931a763d",
-   "title": "[任务] 寻找个人品牌和 UGC 内容的视频编辑",
-   "desc": "[已删除]",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-28T01:57:13+00:00",
-   "salary": "",
-   "remote": false,
    "web3": false
   },
   {
@@ -3488,17 +3840,6 @@
    "salary": "",
    "remote": true,
    "web3": true
-  },
-  {
-   "id": "2af79238f717",
-   "title": "寻找一位可以画武士杰克风格的漫画艺术家",
-   "desc": "[已删除]",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-27T21:57:06+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
   },
   {
    "id": "d5181fe108ef",
@@ -3952,28 +4293,6 @@
    "web3": false
   },
   {
-   "id": "a987b1828543",
-   "title": "\\[付费工作\\] 寻找专业视频编辑器 – 军事 RTS 游戏的俄罗斯-乌克兰战争电影介绍",
-   "desc": "大家好！\n\n我正在为一个付费项目寻找一位熟练且经验丰富的视频编辑器，该项目涉及有关俄罗斯-乌克兰战争的电影介绍视频。\n\n该视频将作为我目前正在开发的一款现代军事 RTS 游戏的主要介绍。这个想法是在玩家进入实际游戏之前建立战争的历史和军事背景。\n\n我的目标是专业的军事纪录片风格，具有类似于电影的氛围",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-27T12:23:32+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "2063567faba5",
-   "title": "(我想要一份工作) 视频编辑",
-   "desc": "哟！我是 Koda，一名视频编辑，目前正在寻找新客户。我主要编辑游戏视频、视频博客、纪录片和动态图形。我刚刚推出了我的作品集，所以请随意查看！ [ 如果您正在寻找编辑，我的 DM 已开放！",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-27T12:14:11+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
    "id": "7507276e449b",
    "title": "[招聘] 英语 精通 Web 开发知识的来电者 | $ 1600 - $ 3200 / 月",
    "desc": "​\n\n我们目前正在招募符合以下要求的候选人。\n\n要求：\n\n母语水平的英语水平。\n\n良好的口头沟通和信心。\n\nWeb 开发知识或经验。\n\n能够进行技术讨论和采访。\n\n首选地点：英国、美国、加拿大、欧洲、拉丁美洲、伊朗和叙利亚\n\n薪酬：每月 1600-3200 美元，具体取决于专业知识。付款条件将在入职前讨论。\n\n有兴趣并且有资格吗？\n\n给我发一条私信",
@@ -3981,17 +4300,6 @@
    "source": "海外在招",
    "published": "2026-11-27T10:51:10+00:00",
    "salary": "$ 1600 - $ 3200",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "016f4c342ee5",
-   "title": "寻找简短编辑器🎥",
-   "desc": "我正在寻找一位熟练的**短视频编辑器**以建立长期合作伙伴关系。 \n**要求：** \n必须使用 **Adobe Premiere Pro** \n必须使用 **Topaz Video AI**\n\n体验编辑引人入胜的简短内容 \n可靠、一致且能够按时完成任务\n\n**寻找：** 有兴趣通过持续的工作建立长期工作关系的人。 \n感兴趣的？ \n\n**包含您之前的工作、您的费率和空闲时间的示例。**",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-27T10:33:59+00:00",
-   "salary": "",
    "remote": false,
    "web3": false
   },
@@ -4051,39 +4359,6 @@
    "web3": false
   },
   {
-   "id": "5abd7ea9f23e",
-   "title": "为 Project Zomboid 游戏视频聘请长篇视频编辑（160-400 美元）",
-   "desc": "大家好， \n试图找到一个可靠的编辑、一个良好的沟通者以及一个不只是向我的职位发布发送模板回复或人工智能回复的人已经成为*一场噩梦。* \n所以，我现在来到 Reddit 来尝试尽可能广泛的领域\n\n我运营自己的 Project Zomboid YT 频道 (Kezza)，我主要在一个小团队中工作，并且更喜欢让一两个编辑接受我的工作流程培训。 \n\n我的 YTJobs 上有 400 个库存标准模板回复或人工智能回复应用程序，所以请",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-27T09:56:27+00:00",
-   "salary": "$160-$400",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "27288bb8fbb9",
-   "title": "招聘视频编辑 - 房地产和Talking head",
-   "desc": "招聘视频编辑 - 房地产和Talking head\n\n要求：\n\n年龄：22+（严格禁止学生）。\n\n只有印第安人\n\n愿意接受反馈并学习。\n\n软件：熟练掌握Premiere Pro、After Effects。\n\n工作类型：基于项目/自由职业。\n\n付款方式：每个项目\n\n如何申请（包含以下内容）：\n\n1.提及您的可用时间 (IST)。 \n[**2.链接**](",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-27T09:48:12+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "d4c315b25938",
-   "title": "[招聘] 寻找 4 名短片编辑 – 30 条短片/月 40 美元",
-   "desc": "",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-27T09:28:16+00:00",
-   "salary": "$40",
-   "remote": false,
-   "web3": false
-  },
-  {
    "id": "19416f2ac3cf",
    "title": "💗 职业提示：让您的简历更容易浏览。",
    "desc": "💗 职业提示：让你的简历更容易浏览。 \n\n您的经验可能是相关的，但招聘人员可以快速找到它吗？\n\n有几件事值得检查：\n\n• 清晰的职位名称- 让您以前的角色易于理解。\n• 相关经验- 突出显示与职位相匹配的工作。\n• 具体成就- 显示您所取得的成就，而不仅仅是您负责的事情。\n• 简单的格式设置- 使各部分井井有条且易于阅读。\n\n 试试这个：打开你的简历并扫描 15 秒。\n\nCan",
@@ -4114,28 +4389,6 @@
    "published": "2026-11-27T09:00:38+00:00",
    "salary": "",
    "remote": true,
-   "web3": false
-  },
-  {
-   "id": "0e9eab58b1d6",
-   "title": "寻找编辑",
-   "desc": "我正在寻找一位编辑，可以用有趣的模因和有趣的音频编辑我的故事时间",
-   "cat": "writing",
-   "source": "海外在招",
-   "published": "2026-11-27T08:56:33+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "1a01611a6089",
-   "title": "[招聘] 20-30 秒游戏短片的短片编辑（卢比/视频）",
-   "desc": "职位：游戏短片编辑预算：每个视频 500 卢比 - 1000 卢比（通过 UPI 付款）长度：每个编辑视频 20 到 30 秒\n\n概述：我需要一个能够处理游戏内容的整个简短流程的人。您将负责观看原始游戏玩法，提取最精彩的 20 到 30 秒，并将其编辑成精美的快节奏短片。\n\n要求：\n\n* 内容策划：善于洞察有趣或病毒式游戏的魅力。\n* 剪辑技能：精通动态字幕，",
-   "cat": "writing",
-   "source": "海外在招",
-   "published": "2026-11-27T08:50:53+00:00",
-   "salary": "",
-   "remote": false,
    "web3": false
   },
   {
@@ -4590,17 +4843,6 @@
    "web3": false
   },
   {
-   "id": "2fc93fac6eb6",
-   "title": "客户经理 - 波兰 - ElevenLabs",
-   "desc": "关于 ElevenLabs ElevenLabs 是一家人工智能研究和产品公司，致力于改变我们与技术互动的方式。我们于 2023 年 1 月推出了第一个类人人工智能语音模型。如今，我们为数百万用户和数千家企业提供服务 - 从快速发展的初创公司到德国电信和 Meta 等大型企业。我们的投资者都是世界上最知名的投资者，包括 Andreessen Horowitz、ICONIQ Growth 和红杉资本。我们已经筹集了 6.25 亿美元的资金，我们的最新估值为 18B",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-27T00:20:36+00:00",
-   "salary": "$625",
-   "remote": true,
-   "web3": false
-  },
-  {
    "id": "61eae035e297",
    "title": "[招聘] 寻找网络安全讲师 - （付费培训 ➡️ 兼职 ➡️ 全职潜力）",
    "desc": "[已删除]",
@@ -4819,28 +5061,6 @@
    "salary": "$ 152000 - 199500",
    "remote": true,
    "web3": true
-  },
-  {
-   "id": "bf11efea1d34",
-   "title": "SAP FI 顾问（8 年）：过渡到自由职业的最佳方式？",
-   "desc": "大家好，\n\n我是来自柏林的 SAP 财务顾问。我在不同行业拥有 8 年经验，包括数据迁移。我想成为自由职业者，但在项目确定之前我不想辞职。 \n您是如何进行切换的？\n\n您是如何完成您的第一个项目的？您会采取哪些不同的做法？",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-26T15:18:51+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "62692a11e57d",
-   "title": "从事自由职业/远程工作的工程师是否存在？您在哪里找到工作的？",
-   "desc": "如果工程师在家工作，我非常感兴趣。你在哪里找到工作？",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-26T15:12:49+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": false
   },
   {
    "id": "7d64cb53945c",
@@ -5184,17 +5404,6 @@
    "web3": true
   },
   {
-   "id": "292b5f88e033",
-   "title": "招聘 - 10 个动漫创意实习生 - 作家、艺术家、作词家、创作者 - 远程 - 每月 10,000 卢比 - 15,000 卢比",
-   "desc": "[已删除]",
-   "cat": "writing",
-   "source": "海外在招",
-   "published": "2026-11-26T09:48:42+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": false
-  },
-  {
    "id": "b51d39e0ee68",
    "title": "[招聘] 经验丰富内容撰稿人",
    "desc": "[已删除]",
@@ -5525,17 +5734,6 @@
    "web3": false
   },
   {
-   "id": "0cfbe0c22203",
-   "title": "雇用一位艺术家进行现场人物绘图",
-   "desc": "[已删除]",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-26T05:32:11+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
    "id": "5fc317008198",
    "title": "企业客户经理 - 纽约 — zimperium",
    "desc": "Zimperium® 是企业移动安全领域的行业领导者，是第一家也是唯一一家提供完整移动威胁防御系统的公司，该系统可针对已知和未知的下一代高级移动网络攻击和恶意软件提供实时、设备上的世界级保护。 \n  �   \n 我们的 MTD 和屡获殊荣的基于机器学习的引擎使用非侵入式方法来保护 IOS、Android 和 Windows 设备免受设备、网络、网络钓鱼和应用程序攻击",
@@ -5679,28 +5877,6 @@
    "web3": false
   },
   {
-   "id": "1738948e8d2e",
-   "title": "客户客户经理 — Jobgether",
-   "desc": "这个职位是代表一家合作伙伴公司列出的，该公司负责管理所有应用程序和后续步骤。我们的合作伙伴正在寻找驻美国的客户客户经理。 \n 作为客户客户经理，您将通过在指定区域制定和执行战略销售计划来推动收入增长和新客户获取。您将管理整个销售周期，从勘探和机会资格到谈判和合同签订，重点关注大型企业",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-26T02:00:13+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": false
-  },
-  {
-   "id": "eb466d21ae69",
-   "title": " 战略客户总监，南/中部 (TOLA) — Jobgether",
-   "desc": "该职位代表合作伙伴公司列出，该公司管理所有申请和后续步骤。我们的合作伙伴正在寻找驻美国的南部/中部 (TOLA) 战略客户总监。 \n 作为战略客户总监，您将领导南部/中部 (TOLA) 地区的企业销售，推动业务增长并与一些世界上最大的组织建立战略关系。这是一个以猎人为中心的角色，提供建立",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-26T01:40:12+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": false
-  },
-  {
    "id": "337a9ebcc553",
    "title": "[雇用]某人为我的频道制作我们中间的游戏玩法。",
    "desc": "本质上，我所寻找的只是有人作为有影响力的队友来玩“我们之中”并赢得一场比赛（而不仅仅是您在整个地图上徘徊）时间）或作为冒名顶替者。我希望它变得有趣，而不仅仅是一个人在“船”周围漫游。\n\n但这就是我正在寻找的东西，但我只想要游戏玩法的基本镜头：[",
@@ -5712,28 +5888,6 @@
    "web3": false
   },
   {
-   "id": "a6b1cef10891",
-   "title": "旅行客户经理 - 神经病学/罕见疾病 — Jobgether",
-   "desc": "的机会。该职位代表合作伙伴公司列出，该合作伙伴公司管理所有申请和后续步骤。我们的合作伙伴正在寻找一名驻美国的旅行客户经理 - 神经病学/罕见疾病。 \n 作为一名旅行客户经理，您将推动商业增长并扩大神经病学和罕见疾病领域创新疗法的使用范围。您将与跨任务的医疗保健专业人员、诊所、付款人和患者倡导团体建立信任关系",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-26T01:20:11+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": false
-  },
-  {
-   "id": "abfe9f9cbd84",
-   "title": "产品营销经理 - Ostro — Veeva Systems",
-   "desc": "Veeva Systems 是一家以使命为导向的组织，也是行业云领域的先驱，帮助生命科学公司更快地为患者提供治疗方法。作为历史上增长最快的 SaaS 公司之一，我们上一财年的收入超过 20 亿美元，未来具有巨大的增长潜力。 \n  �   \n Veeva 的核心是我们的价值观：做正确的事、客户成功、员工成功和速度。我们不仅仅是一家上市公司，我们在 2021 年创造了历史，成为一家公益公司 c",
-   "cat": "marketing",
-   "source": "海外在招",
-   "published": "2026-11-26T01:00:13+00:00",
-   "salary": "$2",
-   "remote": true,
-   "web3": false
-  },
-  {
    "id": "e430c48d4567",
    "title": "寻找游戏短片编剧",
    "desc": "[已删除]",
@@ -5742,17 +5896,6 @@
    "published": "2026-11-26T00:46:10+00:00",
    "salary": "",
    "remote": false,
-   "web3": false
-  },
-  {
-   "id": "ba692f14edf4",
-   "title": "AIPower 招全栈工程师｜虚拟卡 / 网上银行 / AI 代理支付",
-   "desc": "AIPower 招全栈工程师｜虚拟卡 / Online Banking / AI Agent 支付\n\n 🌍 Remote: 全球远程\n 🇨🇳 中国候选人: 未明确 (公司在中国大陆有团队)\n 💼 类型: 合同制合作/全职远程\n 💰 薪资: 30K-45K 人民币/月 (12 薪)\n 🗓 源发布日期: \n\n ⚠️ 注意: 岗位涉及加密货币/虚拟卡/在线银行业务，行业波动较大且存在合规风险。\n\n岗位职责:\n• 负责两款虚拟信用卡和 Online Banking 产品的功能开发、发布和线上排障。\n• 参与 AI Agent 支付和移动端 App 项目，从方案到上线全程参与。\n\n岗位要求:\n• 技术栈要求：前端 Next.js、React、TypeScript，后端 Node.js、NestJS/Express，数据与任务用 PostgreSQL、Redis、BullMQ，部署用 Docker、Terraform。\n• 有成熟线上产品经验，独立负责过核心功能，能确保系统稳定与体验。\n• 具备强自主学习能力，能主动查资料、读文档并快速验证陌生业务。\n• 有支付、金融科技或 A",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-26T00:34:04+00:00",
-   "salary": "",
-   "remote": true,
    "web3": false
   },
   {
@@ -5995,39 +6138,6 @@
    "published": "2026-11-25T14:51:13+00:00",
    "salary": "",
    "remote": false,
-   "web3": false
-  },
-  {
-   "id": "12ce7e47b5f2",
-   "title": "商业经理 - 欧洲 — Lyra Health",
-   "desc": "关于 Lyra \n Lyra Health 是为雇主提供心理健康解决方案的领先提供商，为全球超过 2000 万人提供支持。该公司已提供 1300 万次心理保健治疗，发表了 20 多项同行评审研究，并在可及性、临床有效性和成本效率方面取得了无与伦比的成果。广泛的同行评审研究证实，Lyra 的变革性护理模式可以帮助人们以两倍的速度康复，并导致每年减少 26%",
-   "cat": "marketing",
-   "source": "海外在招",
-   "published": "2026-11-25T14:40:09+00:00",
-   "salary": "$ 40800 - 56000",
-   "remote": true,
-   "web3": false
-  },
-  {
-   "id": "e6796b07e37f",
-   "title": "SEO - 经理 — Bounteous",
-   "desc": "Bounteous 是一家全球人工智能服务公司，代理工程和人类经验融合在一起，为企业带来变革性的业务成果。我们帮助组织设计、构建和扩展人工智能驱动的产品、平台和流程。 Bounteous 在全球拥有 5,000 多名团队成员，提供持久的人工智能，推动采用和成果，使组织从实验走向真正的转型。 Bounteous 得到了总部位于纽约的增长公司 New Mountain Capital 的支持",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-25T14:20:33+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": false
-  },
-  {
-   "id": "94a144492124",
-   "title": "经理，客户管理 — agiloft",
-   "desc": "作为数据优先合同生命周期管理 (CLM) 软件领域最值得信赖的全球领导者，Agiloft 帮助组织使用我们灵活的数据优先协议平台 (DAP) 管理提议、谈判、签署和利用合同的端到端流程。以合同数据为基础，客户可以快速协作地达成协议并利用合同利用强大、务实的人工智能作为合法的竞争优势来实现繁荣。",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-25T14:20:27+00:00",
-   "salary": "",
-   "remote": true,
    "web3": false
   },
   {
@@ -6491,116 +6601,6 @@
    "salary": "",
    "remote": false,
    "web3": true
-  },
-  {
-   "id": "358f83f25275",
-   "title": "PDF 网站聊天机器人",
-   "desc": " 中的工作软件中。我需要一个人工智能聊天助手，它可以驻留在我的网站或移动应用程序中，并自信地回答使用情况",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-24T02:55:14+00:00",
-   "salary": "USD 12 - 20",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "4e6b61e8b95b",
-   "title": "Hiring / SangoPangastra Parshadam",
-   "desc": "# 设计师简介：书籍布局（100 章）\n\n草稿于 2026 年 11 月 24 日为作者准备，发送给未来的设计师\n\n# 1. 项目简介\n\n这本书的标题是《行走在世界之间》。它包含有关高迪亚外士那瓦奉献者、他们的生活以及他们居住和崇拜神灵的地方的章节。翻译后的材料 SangoPangastra Parshadam (SPP) 是书中的书，设计得像一本旧书的书页。这就是羊皮纸页",
-   "cat": "web3",
-   "source": "海外在招",
-   "published": "2026-11-24T01:37:06+00:00",
-   "salary": "$160",
-   "remote": true,
-   "web3": true
-  },
-  {
-   "id": "c17ae69bf322",
-   "title": "[Hiring] PHP 开发人员、Linux 服务器管理员、Web 设计师 - 全职、分布式团队 - GoAdmio (goadmio.com)",
-   "desc": "[已删除]",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-24T01:24:42+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "680467ae6c3e",
-   "title": "-区块链​.com 正在招聘机构销售助理，加密生态系统",
-   "desc": "- Blockchain​.com 正在招聘加密生态系统机构销售助理 \n- ether​.fi 正在招聘 KOL 和社交经理 \n- TRM Labs 正在招聘 Onchain 合规解决方案架构师 \n- OKX 正在招聘税务信息报告主管 \n- Keyrock 正在招聘创新量化开发实习生（DeFi/企业发展） - 伦敦",
-   "cat": "web3",
-   "source": "海外在招",
-   "published": "2026-11-23T22:52:37+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": true
-  },
-  {
-   "id": "cd8f17a2da78",
-   "title": "[招聘]注重细节的标志设计师 - 从模型中重新创建和完善现有标志（16-40 美元）",
-   "desc": "我正在寻找一位经验丰富的平面设计师，他对细节有敏锐的洞察力**，可以从产品模型中复制现有徽标。\n\n我已经有了我想要的标志设计。问题是它当前显示在 3D 产品模型上，我需要将其准确地重新创建为干净、平面的 2D 徽标。\n\n我已经与设计师就此事进行了合作，但结果与原始结果相比仍然存在明显的不一致。\n\n**我需要什么：**\n\n* 准确地重新创建来自refer",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-23T22:34:03+00:00",
-   "salary": "$16–$40",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "38b0589e2e88",
-   "title": "[招聘]盐湖城设计研究人员",
-   "desc": "我在犹他大学的多学科设计项目任教。我们正在盐湖地区寻找一个喜欢在今年春天开发和教授我们的设计研究方法课程的人。理想情况下，您在以用户为中心的设计、设计思维和设计研究方面拥有丰富的经验，并且您喜欢将自己实践中的示例带入课堂。\n\n目标是为学生提供一系列研究方法的实践经验，并帮助他们决定哪种方法只适合",
-   "cat": "design",
-   "source": "海外在招",
-   "published": "2026-11-23T20:28:13+00:00",
-   "salary": "$3-4k",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "70e563346465",
-   "title": "[招聘]基于佣金的销售代表，网络开发机构（全球）",
-   "desc": "[已删除]",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-23T19:35:03+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "bb3e2aef16c5",
-   "title": "[招聘]全球仅佣金B2B任命制定者（网络安全/美国和英国技术）-每笔成交500至800美元+定期",
-   "desc": "[已删除]",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-23T19:20:29+00:00",
-   "salary": "800 USD",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "37eb8f71d04e",
-   "title": "🚀 NEXORA VISUALS 正在招聘！",
-   "desc": "[已删除]",
-   "cat": "misc",
-   "source": "海外在招",
-   "published": "2026-11-23T18:45:44+00:00",
-   "salary": "",
-   "remote": false,
-   "web3": false
-  },
-  {
-   "id": "b5e62643858d",
-   "title": "Reddit：排名平台工程经理",
-   "desc": "总部：远程 - 美国\n\n Reddit 是一个社区的社区。它建立在共同的兴趣、热情和信任的基础上，是互联网上最开放、最真实的对话的所在地。每天，Reddit 用户都会对他们最关心的话题进行提交、投票和评论。 Reddit 拥有 100,000 多个活跃社区和约 1.3 亿每日活跃独立访客，是互联网最大的信息来源之一。欲了解更多信息，请访问",
-   "cat": "tech",
-   "source": "海外在招",
-   "published": "2026-11-23T18:32:25+00:00",
-   "salary": "",
-   "remote": true,
-   "web3": false
   }
  ]
 }
