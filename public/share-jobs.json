@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-02T01:18:08+00:00",
- "count": 152,
+ "updated": "2026-12-03T01:40:48+00:00",
+ "count": 156,
  "jobs": [
+  {
+   "id": "7a0f61a41ba4",
+   "title": "HRBP",
+   "cat": "web3",
+   "salary": "面议",
+   "published": "2026-12-02T09:03:02+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "208a95dc9744",
+   "title": "财务 BP | 的工具。 Nodexx",
+   "cat": "web3",
+   "salary": "USD 2800 - 3600",
+   "published": "2026-12-02T09:01:58+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "096791aa3d94",
+   "title": "招聘： 资深安全工程师（Remote）",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-02T07:40:14+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "42d0f1387ada",
+   "title": "视频制作人 | Brightline Labs",
+   "cat": "web3",
+   "salary": "面议",
+   "published": "2026-12-02T06:01:32+00:00",
+   "source": "海外在招"
+  },
   {
    "id": "7421e7801bf4",
    "title": "新职位空缺：网站和通信管理员",
