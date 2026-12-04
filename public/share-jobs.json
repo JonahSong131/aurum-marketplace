@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-03T01:40:48+00:00",
- "count": 156,
+ "updated": "2026-12-04T03:57:28+00:00",
+ "count": 160,
  "jobs": [
+  {
+   "id": "7601c79f124e",
+   "title": "中高级运营专员 | FineStar",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-03T10:31:17+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "d04b472fd88b",
+   "title": "[招聘] 在德里的 Adarsh Nagar 寻找内容作家",
+   "cat": "design",
+   "salary": "",
+   "published": "2026-12-03T10:13:35+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "c252d5804fe7",
+   "title": "测试开发工程师 | TOP15 交易所",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-03T08:31:28+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "f53463b6cc6f",
+   "title": "资管 BD | 未知加密自营量化交易公司",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-03T07:41:29+00:00",
+   "source": "海外在招"
+  },
   {
    "id": "7a0f61a41ba4",
    "title": "HRBP",
