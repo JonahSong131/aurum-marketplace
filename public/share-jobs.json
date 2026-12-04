@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T03:57:28+00:00",
- "count": 160,
+ "updated": "2026-12-04T14:22:30+00:00",
+ "count": 162,
  "jobs": [
+  {
+   "id": "594301f072da",
+   "title": "社媒运营 | Nexo",
+   "cat": "web3",
+   "salary": "USD 2000",
+   "published": "2026-12-04T11:01:12+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "16c43ea4dba2",
+   "title": "Java架构师（核心交易） | Bitunix Exchange",
+   "cat": "web3",
+   "salary": "面议",
+   "published": "2026-12-04T07:01:11+00:00",
+   "source": "海外在招"
+  },
   {
    "id": "7601c79f124e",
    "title": "中高级运营专员 | FineStar",
