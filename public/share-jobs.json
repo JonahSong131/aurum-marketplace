@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-07T06:33:03+00:00",
- "count": 167,
+ "updated": "2026-12-07T22:32:14+00:00",
+ "count": 171,
  "jobs": [
+  {
+   "id": "005a15c5d3b6",
+   "title": "视频编辑器 — 游戏/YouTube/短片🎬",
+   "cat": "design",
+   "salary": "",
+   "published": "2026-12-07T15:33:39+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "e32805ee9cc4",
+   "title": "招聘游戏 UI/测试/制作人/体验师（Remote）",
+   "cat": "tech",
+   "salary": "",
+   "published": "2026-12-07T09:40:49+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "c703ac8e82e8",
+   "title": "社媒经理 | Hotcoin",
+   "cat": "web3",
+   "salary": "USD 3200 - 6400",
+   "published": "2026-12-07T09:04:14+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "1f072df66511",
+   "title": "广告投放经理 | HOTCOIN",
+   "cat": "web3",
+   "salary": "面议",
+   "published": "2026-12-07T09:02:36+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "34e9d1effccd",
+   "title": "SEO站群专员 | HOTCOIN",
+   "cat": "web3",
+   "salary": "USD 1600 - 2000",
+   "published": "2026-12-07T09:01:25+00:00",
+   "source": "海外在招"
+  },
   {
    "id": "e103958a983b",
    "title": "📅 **远程岗位周报 | **",
@@ -616,14 +656,6 @@
    "cat": "design",
    "salary": "$5.2",
    "published": "2026-11-17T09:00:05+00:00",
-   "source": "海外在招"
-  },
-  {
-   "id": "c703ac8e82e8",
-   "title": "社媒经理 | HOTCOIN",
-   "cat": "web3",
-   "salary": "3200 - 6400 USD",
-   "published": "2026-11-17T07:42:34+00:00",
    "source": "海外在招"
   },
   {
