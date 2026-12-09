@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-08T23:10:11+00:00",
- "count": 179,
+ "updated": "2026-12-09T09:45:52+00:00",
+ "count": 182,
  "jobs": [
+  {
+   "id": "e19b53e7b2e7",
+   "title": "AML 专员",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-09T07:21:21+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "3186c347abdd",
+   "title": "Bifrost BD（市场方向） | Bifrost",
+   "cat": "web3",
+   "salary": "面议",
+   "published": "2026-12-09T06:01:17+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "e13e3974d6da",
+   "title": "技术支持 | Wasabicard",
+   "cat": "web3",
+   "salary": "USD 1760 - 2160",
+   "published": "2026-12-09T02:40:21+00:00",
+   "source": "海外在招"
+  },
   {
    "id": "738c56d22af1",
    "title": "招聘（HK）： 高级服务端开发工程师， 链上数据开发工程师， EVM 交易路由工程师， 做市系统后端开发工程师（交易/对冲/撮合引擎）",
