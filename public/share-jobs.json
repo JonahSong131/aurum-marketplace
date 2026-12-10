@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-10T02:28:10+00:00",
- "count": 185,
+ "updated": "2026-12-10T17:46:15+00:00",
+ "count": 192,
  "jobs": [
+  {
+   "id": "058ec651e94d",
+   "title": "风控算法工程师 | BITBASE",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-10T11:00:41+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "60b46816e11d",
+   "title": "Web3本地化翻译 | BITBASE",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-10T10:31:07+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "b86605d62b36",
+   "title": "数仓测试工程师 | BITBASE",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-10T10:30:58+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "4f3f11dda00e",
+   "title": "风控运营专员 | BITBASE",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-10T10:30:44+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "d8a0ff9d10ea",
+   "title": "品牌负责人（铭文项目）",
+   "cat": "web3",
+   "salary": "USD 2400 - 4400",
+   "published": "2026-12-10T06:41:55+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "b8a8e84f630e",
+   "title": "产品经理 | Deepcoin",
+   "cat": "web3",
+   "salary": "USD 2400 - 4800",
+   "published": "2026-12-10T06:41:19+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "ffd4b0835bc3",
+   "title": "CFD（差价合约）增长运营",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-10T06:40:52+00:00",
+   "source": "海外在招"
+  },
   {
    "id": "f434fae3d5f2",
    "title": "合约运营（美股） | MEXC",
