@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-09T09:45:52+00:00",
- "count": 182,
+ "updated": "2026-12-10T02:28:10+00:00",
+ "count": 185,
  "jobs": [
+  {
+   "id": "f434fae3d5f2",
+   "title": "合约运营（美股） | MEXC",
+   "cat": "web3",
+   "salary": "面议",
+   "published": "2026-12-09T10:42:23+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "c8b8aba356b6",
+   "title": "反洗钱分析师 | MEXC",
+   "cat": "web3",
+   "salary": "面议",
+   "published": "2026-12-09T10:42:00+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "bb6ac45b13f4",
+   "title": "KYC 分析师 | MEXC",
+   "cat": "marketing",
+   "salary": "面议",
+   "published": "2026-12-09T10:41:34+00:00",
+   "source": "海外在招"
+  },
   {
    "id": "e19b53e7b2e7",
    "title": "AML 专员",
