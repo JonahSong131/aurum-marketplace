@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-10T17:46:15+00:00",
- "count": 192,
+ "updated": "2026-12-11T08:56:09+00:00",
+ "count": 196,
  "jobs": [
+  {
+   "id": "f9ed8385576c",
+   "title": "UI交互UX设计师| Omniporta",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-11T07:00:58+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "88610772c41c",
+   "title": "地点：尼日利亚阿布贾",
+   "cat": "tech",
+   "salary": "",
+   "published": "2026-12-11T04:20:41+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "0f49a3cbacea",
+   "title": "[优惠] 与他的神奇宝贝团队的培训师𓏲 ๋࣭ ࣪ ˖🎐 |佣金起价 72 美元。",
+   "cat": "design",
+   "salary": "$72.",
+   "published": "2026-12-11T02:13:48+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "8e5981a9059a",
+   "title": "[招聘]在印度海得拉巴",
+   "cat": "support",
+   "salary": "",
+   "published": "2026-12-10T16:47:45+00:00",
+   "source": "海外在招"
+  },
   {
    "id": "058ec651e94d",
    "title": "风控算法工程师 | BITBASE",
