@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-22T05:38:48+00:00",
- "count": 219,
+ "updated": "2026-12-22T13:32:27+00:00",
+ "count": 223,
  "jobs": [
+  {
+   "id": "e9a47ac23975",
+   "title": "BD（合约） | NEXO APAC",
+   "cat": "web3",
+   "salary": "USD 800 - 4800",
+   "published": "2026-12-22T10:01:20+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "cc80fed6d415",
+   "title": "BD / 市场 | Bitbase",
+   "cat": "web3",
+   "salary": "USD 1600 - 2400",
+   "published": "2026-12-22T09:00:43+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "a3909fc0c111",
+   "title": "白帽SEO | FineStar",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-22T08:30:57+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "2a19dddad048",
+   "title": "支付运营经理（商户支持方向）",
+   "cat": "marketing",
+   "salary": "USD 1800 - 3600",
+   "published": "2026-12-22T06:40:59+00:00",
+   "source": "海外在招"
+  },
   {
    "id": "a1a14442b2ca",
    "title": "Golang 工程师（高级） | StarPago",
