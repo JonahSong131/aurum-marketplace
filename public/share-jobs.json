@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-23T01:04:11+00:00",
- "count": 223,
+ "updated": "2026-12-23T09:37:00+00:00",
+ "count": 231,
  "jobs": [
+  {
+   "id": "32ef297a35a2",
+   "title": "交易所诚聘大数据架构师/首席数据架构师 | 交易所",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-23T09:04:12+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "95f20455d943",
+   "title": "#Менеджер_по_подбору_персонала",
+   "cat": "misc",
+   "salary": "",
+   "published": "2026-12-23T08:03:03+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "54dcc26f4aca",
+   "title": "风控产品经理 / 专家",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-23T06:20:52+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "97bc7d3e826d",
+   "title": "招聘： 资深 C++ 交易系统专家/架构师（Web3，远程办公）",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-23T03:38:00+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "1bd51ebffa49",
+   "title": "安卓工程师（初中级） | AstroX",
+   "cat": "web3",
+   "salary": "USD 2000 - 3200",
+   "published": "2026-12-23T03:01:19+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "11bd422fbb3a",
+   "title": "Java工程师| AstroX",
+   "cat": "web3",
+   "salary": "USD 2880 - 5200",
+   "published": "2026-12-23T03:00:40+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "10210cb72461",
+   "title": "用户增长运营 | HOTCOIN",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-23T02:21:06+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "89e7c1e3a9be",
+   "title": "风控经理 | HOTCOIN",
+   "cat": "tech",
+   "salary": "USD 2400 - 6400",
+   "published": "2026-12-23T01:21:07+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "8c397008c349",
+   "title": "SEO（站群SEO与精品站运营） | HOTCOIN",
+   "cat": "web3",
+   "salary": "面议",
+   "published": "2026-12-23T01:20:45+00:00",
+   "source": "海外在招"
+  },
   {
    "id": "e9a47ac23975",
    "title": "BD（合约） | NEXO APAC",
@@ -96,14 +168,6 @@
    "cat": "tech",
    "salary": "",
    "published": "2026-12-20T07:01:18+00:00",
-   "source": "海外在招"
-  },
-  {
-   "id": "95f20455d943",
-   "title": "#Менеджер_по_подбору_и_адаптации_персонала",
-   "cat": "misc",
-   "salary": "",
-   "published": "2026-12-19T09:02:45+00:00",
    "source": "海外在招"
   },
   {
