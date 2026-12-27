@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-27T04:25:39+00:00",
- "count": 240,
+ "updated": "2026-12-27T12:43:14+00:00",
+ "count": 242,
  "jobs": [
+  {
+   "id": "0c28894720b4",
+   "title": "团队首席客户经理（绩效/注册会计师）",
+   "cat": "misc",
+   "salary": "",
+   "published": "2026-12-27T09:06:12+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "4ca2955b9fbf",
+   "title": "TeamCi/季节性 - 远程）",
+   "cat": "design",
+   "salary": "",
+   "published": "2026-12-27T09:00:29+00:00",
+   "source": "海外在招"
+  },
   {
    "id": "beed48904719",
    "title": "深圳外企好职位：GenAI engineer，原来团队从印度迁到了深圳",
