@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-28T22:01:24+00:00",
- "count": 242,
+ "updated": "2026-12-29T05:59:40+00:00",
+ "count": 246,
  "jobs": [
+  {
+   "id": "130e0d3b40b0",
+   "title": "渠道运营 | 上海翃图网络科技有限公司",
+   "cat": "web3",
+   "salary": "面议",
+   "published": "2026-12-29T03:20:52+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "1a93047a0fcb",
+   "title": "资深反洗钱分析师 | BYDFi",
+   "cat": "web3",
+   "salary": "USD 4000 - 6400",
+   "published": "2026-12-29T02:20:53+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "56be1de053dd",
+   "title": "风控策略（法币策略运营） | BYDFi",
+   "cat": "tech",
+   "salary": "USD 3200 - 4000",
+   "published": "2026-12-29T02:20:31+00:00",
+   "source": "海外在招"
+  },
+  {
+   "id": "a6a84badebe3",
+   "title": "BD / 市场 | DeBox",
+   "cat": "web3",
+   "salary": "",
+   "published": "2026-12-29T01:20:37+00:00",
+   "source": "海外在招"
+  },
   {
    "id": "0c28894720b4",
    "title": "团队首席客户经理（绩效/注册会计师）",
