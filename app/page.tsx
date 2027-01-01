@@ -1,312 +1,431 @@
 "use client";
 
-import { useMemo, useState, useEffect } from "react";
-import Link from "next/link";
-import {
-  Briefcase,
-  Globe2,
-  RefreshCw,
-  Search,
-  Copy,
-  Check,
-  Wallet,
-  Coins,
-  Home as HomeIcon,
-  ShieldCheck,
-  TrendingUp,
-} from "lucide-react";
-import { JOBS, JOBS_UPDATED, CATEGORIES, catLabel, timeAgo, WECHAT_ID, WECHAT_NOTE } from "@/lib/jobs";
+import { useEffect, useState } from "react";
 
-const PAGE_SIZE = 48;
+/**
+ * AZUR — The Sunset Aperitivo
+ * Founding-batch reservation page. No payment is taken on this site;
+ * reservations happen over WhatsApp. Price A/B (€34 / €48) is assigned
+ * once per visitor and stored in localStorage; the WhatsApp prefilled
+ * message carries the price the visitor saw.
+ */
 
-function CopyWeChat({ jobId, big = false }: { jobId?: string; big?: boolean }) {
-  const [copied, setCopied] = useState(false);
-  const copy = async () => {
+const WHATSAPP_NUMBER = "8617360036682";
+
+const BOTANICALS = [
+  {
+    name: "Menton lemon peel",
+    origin: "Menton, Côte d'Azur",
+    role: "Bright citrus oils — the first aroma when the glass is raised.",
+    substance: "Limonene-rich peel oils",
+  },
+  {
+    name: "Blood orange",
+    origin: "Sicily / Mediterranean groves",
+    role: "Bitter-sweet depth and the sunset colour in the glass.",
+    substance: "Anthocyanins, natural fruit acids",
+  },
+  {
+    name: "Rosemary",
+    origin: "Provence hillsides",
+    role: "Piney, resinous backbone — unmistakably Mediterranean.",
+    substance: "Rosmarinic acid, carnosic acid",
+  },
+  {
+    name: "Thyme",
+    origin: "Provence garrigue",
+    role: "Warm herbal middle note between citrus and bitterness.",
+    substance: "Thymol (trace, culinary level)",
+  },
+  {
+    name: "Olive leaf",
+    origin: "Côte d'Azur olive groves",
+    role: "Green, slightly saline length — like air off the water.",
+    substance: "Oleuropein",
+  },
+  {
+    name: "Gentian root",
+    origin: "Alpine pastures",
+    role: "The clean, dry bitterness that makes it an aperitivo, not a soft drink.",
+    substance: "Amarogentin — among the most bitter natural compounds known",
+  },
+  {
+    name: "Sea salt",
+    origin: "Mediterranean sea salt",
+    role: "A pinch only: lifts every other flavour, finishes dry.",
+    substance: "Sodium chloride (trace)",
+  },
+  {
+    name: "Lavender",
+    origin: "Provence",
+    role: "A whisper in the background. Never the headline.",
+    substance: "Linalool (trace)",
+  },
+];
+
+const PROCESS = [
+  {
+    step: "01",
+    title: "Botanicals, sourced by name",
+    body: "Every plant is bought from a named growing region — Menton for lemon peel, Provence for herbs, alpine pastures for gentian root. The batch card lists where each ingredient came from and when it was harvested.",
+  },
+  {
+    step: "02",
+    title: "Infusion & blending",
+    body: "Botanicals are infused and blended in small lots so the bitterness stays dry and structured, the way a classic aperitivo should taste — without alcohol doing the work.",
+  },
+  {
+    step: "03",
+    title: "Bottling on the Côte d'Azur",
+    body: "The founding batch will be bottled by a beverage producer in the Côte d'Azur region of France (producer being finalised — we will publish the town and bottling date on the batch card before any bottle ships).",
+  },
+  {
+    step: "04",
+    title: "Numbered batch, open record",
+    body: "Each batch is numbered. Scan the card in your case to see harvest dates, infusion dates, bottling date and the full ingredient list for that exact batch. Nothing hidden, nothing vague.",
+  },
+  {
+    step: "05",
+    title: "Delivered where the sun sets",
+    body: "First delivery area: Monaco, Antibes, Cannes and the marinas between — to yachts, villas and hotel bars. Ambient-stable, no cold chain, cellar it like a fine bottle.",
+  },
+];
+
+export default function Home() {
+  const [price, setPrice] = useState<number | null>(null);
+
+  useEffect(() => {
     try {
-      await navigator.clipboard.writeText(WECHAT_ID);
-    } catch {
-      const ta = document.createElement("textarea");
-      ta.value = WECHAT_ID;
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand("copy");
-      document.body.removeChild(ta);
-    }
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2200);
-  };
-  return (
-    <button
-      onClick={copy}
-      className={
-        big
-          ? "btn-gold px-9 py-4 text-base"
-          : "inline-flex items-center gap-2 rounded-full border border-gold-200/25 bg-gold-100/10 px-4 py-2 text-xs font-medium text-gold-100 transition hover:border-gold-200/50 hover:bg-gold-100/20"
+      const saved = window.localStorage.getItem("azur_price_group");
+      if (saved === "34" || saved === "48") {
+        setPrice(Number(saved));
+      } else {
+        const assigned = Math.random() < 0.5 ? 34 : 48;
+        window.localStorage.setItem("azur_price_group", String(assigned));
+        setPrice(assigned);
       }
-    >
-      {copied ? <Check size={big ? 18 : 14} /> : <Copy size={big ? 18 : 14} />}
-      {copied
-        ? "微信号已复制，去微信添加"
-        : big
-          ? "提交岗位申请"
-          : "申请岗位"}
-    </button>
-  );
-}
+    } catch {
+      setPrice(48);
+    }
+  }, []);
 
-export default function HomePage() {
-  const [cat, setCat] = useState("all");
-  const [q, setQ] = useState("");
-  const [limit, setLimit] = useState(PAGE_SIZE);
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
-
-  const filtered = useMemo(() => {
-    const kw = q.trim().toLowerCase();
-    return JOBS.filter((j) => {
-      if (cat !== "all" && j.cat !== cat) return false;
-      if (kw && !(j.title + " " + j.desc).toLowerCase().includes(kw)) return false;
-      return true;
-    });
-  }, [cat, q]);
-
-  const shown = filtered.slice(0, limit);
-  const fresh24 = JOBS.filter(
-    (j) => Date.now() - new Date(j.published).getTime() < 86400000
-  ).length;
-
-  const catCount = (key: string) => JOBS.filter((j) => j.cat === key).length;
+  const waLink = (topic: string) => {
+    const priceText = price ? ` (€${price}/700ml founding batch)` : "";
+    const text =
+      topic === "gift"
+        ? `Hi, I'm interested in the AZUR three-bottle gift case with engraved yacht name. Please tell me the price and how to reserve.`
+        : `Hi, I'm interested in AZUR alcohol-free aperitivo${priceText}. Please tell me how to reserve.`;
+    return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+  };
 
   return (
-    <main className="min-h-screen">
-      {/* ================= Hero ================= */}
-      <section className="relative overflow-hidden pt-20 pb-14 sm:pt-28">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_50%_at_50%_0%,rgba(221,199,140,0.12),transparent)]" />
-        <div className="mx-auto max-w-7xl px-5">
-          <p className="mb-5 flex items-center gap-2 text-xs uppercase tracking-[0.35em] text-gold-200/70">
-            <Globe2 size={14} /> Global Remote Jobs · 每日上新
+    <div className="relative overflow-hidden">
+      {/* ---------- Header ---------- */}
+      <header className="absolute inset-x-0 top-0 z-20">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
+          <span className="font-serif text-2xl font-semibold tracking-[0.35em] text-gold-100">
+            AZUR
+          </span>
+          <a
+            href={waLink("reserve")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border border-gold-400/40 px-4 py-2 text-xs font-semibold tracking-wide text-gold-100 transition hover:bg-gold-400/10"
+          >
+            Reserve on WhatsApp
+          </a>
+        </div>
+      </header>
+
+      {/* ---------- Hero ---------- */}
+      <section
+        className="relative px-5 pb-20 pt-32 sm:pt-40"
+        style={{
+          background:
+            "linear-gradient(180deg,#0a1626 0%,#12263f 34%,#3d3550 58%,#8a4b3a 80%,#c97b4a 100%)",
+        }}
+      >
+        <div className="mx-auto max-w-3xl text-center">
+          <p className="text-xs font-semibold uppercase tracking-[0.4em] text-gold-200/80">
+            Côte d&rsquo;Azur · Alcohol-Free
           </p>
-          <h1 className="font-serif text-4xl leading-tight sm:text-6xl">
-            全球<span className="gold-text">线上工作</span>，每天都有新机会
+          <h1 className="mt-5 font-serif text-5xl font-semibold leading-tight text-gold-100 sm:text-6xl">
+            The Sunset Aperitivo
           </h1>
-          <p className="mt-5 max-w-2xl text-sm leading-7 text-ink-50/70 sm:text-base">
-            我们每天筛选海外真实在招的远程岗位，人工核验后发布。看中哪个岗位，提交申请即可 ——
-            不用注册平台、不用写英文求职信，顾问一对一帮你对接。
+          <p className="mx-auto mt-6 max-w-xl text-base leading-7 text-gold-100/80 sm:text-lg">
+            One glass at golden hour, for everyone on board — the skipper,
+            the guest who doesn&rsquo;t drink, the one rising at dawn.
+            Dry, bitter, botanical. No alcohol, no explanations.
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center gap-6">
-            <CopyWeChat big />
-            <div className="text-xs leading-5 text-ink-50/50">
-              微信号 <span className="font-mono text-gold-200">{WECHAT_ID}</span>
-              <br />
-              {WECHAT_NOTE}
+          {/* Bottle */}
+          <div className="mx-auto mt-12 flex justify-center" aria-hidden="true">
+            <div className="relative">
+              <div className="mx-auto h-10 w-7 rounded-t-md bg-[#1c2f47]" />
+              <div className="mx-auto h-6 w-16 rounded-t-[2rem] bg-gradient-to-b from-[#27405e] to-[#7a3b2e]" />
+              <div
+                className="flex h-72 w-36 flex-col items-center justify-center rounded-b-3xl rounded-t-lg px-3 shadow-2xl"
+                style={{
+                  background:
+                    "linear-gradient(180deg,#a34a30 0%,#7e3524 55%,#5c2718 100%)",
+                }}
+              >
+                <span className="font-serif text-2xl font-semibold tracking-[0.3em] text-gold-100">
+                  AZUR
+                </span>
+                <span className="mt-2 text-[10px] uppercase tracking-[0.25em] text-gold-100/70">
+                  Sunset Aperitivo
+                </span>
+                <span className="mt-1 text-[10px] uppercase tracking-[0.25em] text-gold-100/50">
+                  0.0% · 700ml
+                </span>
+              </div>
             </div>
           </div>
 
-          {/* 大搜索框：进来就能搜 */}
-          <form
-            onSubmit={(e) => {
-              e.preventDefault();
-              document.getElementById("jobs")?.scrollIntoView({ behavior: "smooth" });
-            }}
-            className="relative mt-8 max-w-xl"
-          >
-            <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-gold-300/70" />
-            <input
-              value={q}
-              onChange={(e) => { setQ(e.target.value); setLimit(PAGE_SIZE); }}
-              placeholder="搜你想要的岗位：翻译 / 客服 / 设计 / python / web3 …"
-              className="w-full rounded-full border border-gold-200/25 bg-white/5 py-4 pl-12 pr-32 text-sm text-ink-10 placeholder:text-ink-50/40 focus:border-gold-200/60 focus:bg-white/10 focus:outline-none"
-            />
-            <button
-              type="submit"
-              className="btn-gold absolute right-1.5 top-1/2 -translate-y-1/2 px-5 py-2.5 text-xs"
+          <div className="mt-12">
+            <p className="text-sm uppercase tracking-[0.3em] text-gold-200/70">
+              Founding batch · 700ml
+            </p>
+            <p className="mt-2 font-serif text-5xl font-semibold text-gold-100">
+              {price ? `€${price}` : "—"}
+            </p>
+            <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-gold-100/70">
+              First batch in preparation. Limited numbered bottles.
+              No payment now — reserve on WhatsApp and we confirm
+              availability before anything is charged.
+            </p>
+            <a
+              href={waLink("reserve")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-gold mt-7"
             >
-              搜索岗位
-            </button>
-          </form>
-          <p className="mt-3 text-xs leading-5 text-ink-50/45">
-            {filtered.length} 个岗位可搜 · 覆盖开发 / 设计 / 客服 / 运营 / 币圈 / 写作翻译 · 每天持续上新
-          </p>
+              Reserve via WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
 
-          {/* 数据条 */}
-          <div className="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-4">
+      {/* ---------- The ritual ---------- */}
+      <section className="px-5 py-20">
+        <div className="mx-auto max-w-3xl text-center">
+          <h2 className="font-serif text-4xl font-semibold text-gold-100">
+            The ritual, kept
+          </h2>
+          <p className="mx-auto mt-5 max-w-xl leading-7 text-gold-100/75">
+            Pour one part AZUR over ice, add three parts sparkling water,
+            finish with a strip of lemon peel. Bitter first, citrus bright,
+            a saline herbal finish — built to sit beside the wine list,
+            not apologise to it.
+          </p>
+          <div className="mt-10 grid gap-4 text-left sm:grid-cols-3">
             {[
-              { icon: Briefcase, num: String(JOBS.length), label: "在招岗位" },
-              { icon: TrendingUp, num: String(fresh24), label: "近 24 小时上新" },
-              { icon: Globe2, num: "8", label: "岗位类别" },
-              { icon: ShieldCheck, num: "0 元", label: "求职者费用" },
-            ].map(({ icon: Icon, num, label }) => (
-              <div key={label} className="glass rounded-2xl p-4">
-                <Icon size={18} className="mb-2 text-gold-300" />
-                <div className="font-serif text-2xl text-gold-100">{mounted ? num : "—"}</div>
-                <div className="mt-0.5 text-xs text-ink-50/55">{label}</div>
+              ["Dry, not sweet", "Gentian bitterness up front. Low sugar, clean finish."],
+              ["For the whole boat", "0.0% alcohol. Skipper, crew and guests raise the same glass."],
+              ["Cellar-stable", "Ambient storage, long shelf life. No cold chain, no fuss."],
+            ].map(([t, b]) => (
+              <div key={t} className="card p-5">
+                <h3 className="font-serif text-xl font-semibold text-gold-200">{t}</h3>
+                <p className="mt-2 text-sm leading-6 text-gold-100/70">{b}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ================= 筛选 ================= */}
-      <section className="sticky top-[133px] z-30 border-y border-white/5 bg-ink-900/80 backdrop-blur-md md:top-[100px]">
-        <div className="mx-auto max-w-7xl px-5 py-3">
-          <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
-            <div className="flex gap-2 overflow-x-auto pb-1 lg:pb-0">
-              <button
-                onClick={() => { setCat("all"); setLimit(PAGE_SIZE); }}
-                className={`whitespace-nowrap rounded-full px-4 py-1.5 text-xs font-medium transition ${
-                  cat === "all"
-                    ? "bg-gradient-to-r from-gold-300 to-gold-500 text-ink-900"
-                    : "border border-white/10 text-ink-50/60 hover:border-gold-200/30 hover:text-gold-100"
+      {/* ---------- Full transparency ---------- */}
+      <section className="px-5 py-20">
+        <div className="mx-auto max-w-4xl">
+          <p className="text-center text-xs font-semibold uppercase tracking-[0.4em] text-gold-300/80">
+            Full transparency
+          </p>
+          <h2 className="mt-4 text-center font-serif text-4xl font-semibold text-gold-100">
+            Every step, shown
+          </h2>
+          <p className="mx-auto mt-5 max-w-2xl text-center leading-7 text-gold-100/75">
+            You should know exactly what is in your glass, where it grew,
+            who bottled it and when. So we publish the whole process —
+            sourcing, production, substances — for every batch.
+          </p>
+
+          <div className="mt-12 space-y-0">
+            {PROCESS.map((p, i) => (
+              <div
+                key={p.step}
+                className={`flex gap-5 py-7 ${i > 0 ? "border-t border-white/5" : ""}`}
+              >
+                <span className="font-serif text-3xl font-semibold text-gold-400/80">
+                  {p.step}
+                </span>
+                <div>
+                  <h3 className="font-serif text-2xl font-semibold text-gold-100">
+                    {p.title}
+                  </h3>
+                  <p className="mt-2 max-w-2xl leading-7 text-gold-100/70">{p.body}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Sample batch card */}
+          <div className="glass mt-10 rounded-3xl p-6 sm:p-8">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 className="font-serif text-2xl font-semibold text-gold-100">
+                Batch card
+              </h3>
+              <span className="rounded-full border border-gold-400/40 px-3 py-1 text-[11px] font-semibold uppercase tracking-widest text-gold-200">
+                Sample — founding batch in preparation
+              </span>
+            </div>
+            <dl className="mt-6 grid gap-x-8 gap-y-4 text-sm sm:grid-cols-2">
+              {[
+                ["Batch", "No. 001 — founding batch (numbered bottles)"],
+                ["Bottled", "Date published here before shipping"],
+                ["Bottling place", "Côte d'Azur region, France (producer being finalised)"],
+                ["Lemon peel", "Menton — harvest window on final card"],
+                ["Herbs", "Provence — harvest window on final card"],
+                ["Alcohol", "0.0%"],
+                ["Sugar", "Low — exact g/100ml on final label"],
+                ["Serve", "1 : 3 with sparkling water, ice, lemon peel"],
+              ].map(([k, v]) => (
+                <div key={k} className="flex flex-col">
+                  <dt className="text-xs uppercase tracking-widest text-gold-300/70">{k}</dt>
+                  <dd className="mt-1 text-gold-100/85">{v}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-6 text-xs leading-5 text-gold-100/50">
+              This card is a sample of the format. Real harvest and bottling
+              dates are printed only when they are true — never invented
+              for marketing.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ---------- Ingredients & substances ---------- */}
+      <section className="px-5 py-20">
+        <div className="mx-auto max-w-4xl">
+          <h2 className="text-center font-serif text-4xl font-semibold text-gold-100">
+            What&rsquo;s inside, and why
+          </h2>
+          <p className="mx-auto mt-5 max-w-2xl text-center leading-7 text-gold-100/75">
+            Eight botanicals, each with a job. Below is what each one
+            contributes and the natural substances behind it — facts,
+            not health promises.
+          </p>
+          <div className="mt-12 overflow-hidden rounded-3xl border border-white/5">
+            {BOTANICALS.map((b, i) => (
+              <div
+                key={b.name}
+                className={`grid gap-2 p-5 sm:grid-cols-[1fr_1.4fr] sm:gap-6 ${
+                  i % 2 ? "bg-white/[0.02]" : ""
                 }`}
               >
-                全部 {JOBS.length}
-              </button>
-              {CATEGORIES.map((c) => (
-                <button
-                  key={c.key}
-                  onClick={() => { setCat(c.key); setLimit(PAGE_SIZE); }}
-                  title={c.desc}
-                  className={`whitespace-nowrap rounded-full px-4 py-1.5 text-xs font-medium transition ${
-                    cat === c.key
-                      ? "bg-gradient-to-r from-gold-300 to-gold-500 text-ink-900"
-                      : "border border-white/10 text-ink-50/60 hover:border-gold-200/30 hover:text-gold-100"
-                  }`}
-                >
-                  {c.label} {catCount(c.key)}
-                </button>
-              ))}
-            </div>
-            <div className="relative shrink-0">
-              <Search size={14} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-ink-50/40" />
-              <input
-                value={q}
-                onChange={(e) => { setQ(e.target.value); setLimit(PAGE_SIZE); }}
-                placeholder="搜岗位关键词，如 translation / 客服 / video…"
-                className="w-full rounded-full border border-white/10 bg-white/5 py-2 pl-9 pr-4 text-xs text-ink-50 placeholder:text-ink-50/35 focus:border-gold-200/40 focus:outline-none lg:w-80"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ================= 岗位列表 ================= */}
-      <section id="jobs" className="mx-auto scroll-mt-32 max-w-7xl px-5 py-10 md:scroll-mt-28">
-        <div className="mb-5 flex items-center justify-between text-xs text-ink-50/45">
-          <span>
-            {filtered.length} 个岗位
-            {cat !== "all" && ` · ${catLabel(cat)}`}
-          </span>
-          <span className="flex items-center gap-1.5">
-            <RefreshCw size={12} />
-            岗位更新于 {timeAgo(JOBS_UPDATED)}
-          </span>
-        </div>
-
-        <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-          {shown.map((j) => (
-            <article key={j.id} className="glass group flex flex-col rounded-2xl p-5 transition hover:border-gold-200/35">
-              <div className="mb-3 flex flex-wrap items-center gap-2 text-[11px]">
-                <span className="flex items-center gap-1 rounded-full bg-white/5 px-2.5 py-0.5 text-ink-50/60">
-                  <ShieldCheck size={10} className="text-gold-300" /> 已核验
-                </span>
-                <span className="text-ink-50/40">{timeAgo(j.published)}</span>
-                <span className="ml-auto font-mono text-ink-50/30">#{j.id}</span>
-              </div>
-
-              <h2 className="font-serif text-lg leading-snug text-ink-10 transition group-hover:text-gold-100">
-                <Link href={`/jobs/${j.id}`}>{j.title}</Link>
-              </h2>
-
-              {j.desc && (
-                <p className="mt-2 line-clamp-3 text-xs leading-5 text-ink-50/55">{j.desc}</p>
-              )}
-
-              <div className="mt-3 flex flex-wrap gap-1.5 text-[11px]">
-                <span className="rounded-full border border-gold-200/20 bg-gold-100/8 px-2.5 py-0.5 text-gold-200/90">
-                  {catLabel(j.cat)}
-                </span>
-                {j.remote && (
-                  <span className="flex items-center gap-1 rounded-full border border-white/10 px-2.5 py-0.5 text-ink-50/60">
-                    <HomeIcon size={10} /> 远程
-                  </span>
-                )}
-                {j.web3 && (
-                  <span className="flex items-center gap-1 rounded-full border border-white/10 px-2.5 py-0.5 text-ink-50/60">
-                    <Coins size={10} /> Web3
-                  </span>
-                )}
-                <span className="flex items-center gap-1 rounded-full border border-white/10 px-2.5 py-0.5 text-ink-50/60">
-                  <Wallet size={10} /> {j.salary ? j.salary.slice(0, 26) : "薪资面议"}
-                </span>
-              </div>
-
-              <div className="mt-4 flex items-center justify-between gap-3 border-t border-white/5 pt-4">
-                <span className="text-[11px] leading-4 text-ink-50/40">
-                  提交后由顾问
-                  <br />
-                  1 对 1 对接
-                </span>
-                <CopyWeChat jobId={j.id} />
-              </div>
-            </article>
-          ))}
-        </div>
-
-        {limit < filtered.length && (
-          <div className="mt-8 text-center">
-            <button
-              onClick={() => setLimit(limit + PAGE_SIZE)}
-              className="btn-gold px-8 py-3 text-sm"
-            >
-              加载更多（还有 {filtered.length - limit} 个）
-            </button>
-          </div>
-        )}
-
-        {filtered.length === 0 && (
-          <div className="glass rounded-2xl p-12 text-center text-sm text-ink-50/55">
-            没有匹配的岗位，换个关键词试试；也可以加微信，让顾问帮你找。
-          </div>
-        )}
-      </section>
-
-      {/* ================= 申请流程 ================= */}
-      <section id="how" className="scroll-mt-32 border-t border-white/5 bg-ink-950/40 md:scroll-mt-28">
-        <div className="mx-auto max-w-7xl px-5 py-14">
-          <h2 className="font-serif text-2xl text-ink-10 sm:text-3xl">
-            看中岗位，<span className="gold-text">三步申请</span>
-          </h2>
-          <div className="mt-8 grid gap-4 md:grid-cols-3">
-            {[
-              { n: "01", title: "提交申请", desc: "点任意岗位的「申请岗位」，添加顾问微信并备注岗位编号。" },
-              { n: "02", title: "顾问核验", desc: "顾问确认该岗位仍在招聘，并告诉你岗位细节、雇主背景与工作方式。" },
-              { n: "03", title: "安排对接", desc: "核验通过后，由顾问直接安排你与雇主方沟通。全程不向求职者收费。" },
-            ].map((s) => (
-              <div key={s.n} className="glass rounded-2xl p-6">
-                <div className="font-serif text-3xl text-gold-300/70">{s.n}</div>
-                <div className="mt-2 text-sm font-semibold text-ink-10">{s.title}</div>
-                <div className="mt-1.5 text-xs leading-5 text-ink-50/55">{s.desc}</div>
+                <div>
+                  <h3 className="font-serif text-xl font-semibold text-gold-100">{b.name}</h3>
+                  <p className="mt-1 text-xs uppercase tracking-widest text-gold-300/70">
+                    {b.origin}
+                  </p>
+                </div>
+                <div>
+                  <p className="leading-6 text-gold-100/75">{b.role}</p>
+                  <p className="mt-1 text-sm text-gold-100/50">
+                    Key natural substance: {b.substance}
+                  </p>
+                </div>
               </div>
             ))}
           </div>
-          <div className="mt-8 flex items-center gap-2 text-xs text-ink-50/45">
-            <ShieldCheck size={14} className="text-gold-300" />
-            所有岗位均经人工核验后发布；遇到失效岗位请告知顾问，我们会立即下架。
+          <p className="mx-auto mt-6 max-w-2xl text-center text-sm leading-6 text-gold-100/55">
+            Alcohol-free (0.0%) and low in sugar, so the glass fits an
+            evening that still has a morning after it. Final nutrition
+            values are printed on the label of each batch.
+          </p>
+        </div>
+      </section>
+
+      {/* ---------- Gift case ---------- */}
+      <section className="px-5 py-20">
+        <div className="mx-auto max-w-3xl">
+          <div
+            className="rounded-3xl p-8 text-center sm:p-12"
+            style={{
+              background:
+                "linear-gradient(160deg,#12263f 0%,#1d2c44 55%,#4a2f33 100%)",
+            }}
+          >
+            <p className="text-xs font-semibold uppercase tracking-[0.4em] text-gold-200/80">
+              The gift case
+            </p>
+            <h2 className="mt-4 font-serif text-4xl font-semibold text-gold-100">
+              Three bottles, your yacht&rsquo;s name engraved
+            </h2>
+            <p className="mx-auto mt-5 max-w-xl leading-7 text-gold-100/75">
+              A presentation case of three founding-batch bottles, the
+              vessel name engraved on the case. Made to hand over at the
+              dock, not to ship in a brown box.
+            </p>
+            <p className="mt-6 font-serif text-2xl text-gold-200">Price on request</p>
+            <a
+              href={waLink("gift")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-gold mt-7"
+            >
+              Ask on WhatsApp
+            </a>
           </div>
         </div>
       </section>
 
-      {/* 手机底部常驻 CTA */}
-      <div className="sticky bottom-0 z-30 border-t border-gold-200/15 bg-ink-900/90 backdrop-blur-md lg:hidden">
-        <div className="flex items-center justify-between gap-3 px-5 py-3">
-          <div className="text-xs leading-4 text-ink-50/60">
-            微信号
-            <span className="ml-1 font-mono text-sm text-gold-200">{WECHAT_ID}</span>
-          </div>
-          <CopyWeChat />
+      {/* ---------- Reserve ---------- */}
+      <section className="px-5 pb-24 pt-4">
+        <div className="mx-auto max-w-2xl text-center">
+          <h2 className="font-serif text-4xl font-semibold text-gold-100">
+            Reserve the founding batch
+          </h2>
+          <p className="mx-auto mt-5 leading-7 text-gold-100/75">
+            Tell us how many bottles, and where your boat will be —
+            Monaco, Antibes, Cannes or further along the coast.
+            We confirm availability first; payment only when your
+            bottles are real and numbered.
+          </p>
+          <p className="mt-6 font-serif text-4xl font-semibold text-gold-100">
+            {price ? `€${price}` : "—"}
+            <span className="ml-2 text-base font-normal text-gold-100/60">/ 700ml</span>
+          </p>
+          <a
+            href={waLink("reserve")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-gold mt-7"
+          >
+            Reserve via WhatsApp
+          </a>
+          <p className="mt-4 text-sm text-gold-100/55">
+            WhatsApp +86 173 6003 6682 · replies in English
+          </p>
         </div>
-      </div>
-    </main>
+      </section>
+
+      {/* ---------- Footer ---------- */}
+      <footer className="border-t border-white/5 px-5 py-10">
+        <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 text-center">
+          <span className="font-serif text-xl font-semibold tracking-[0.35em] text-gold-100">
+            AZUR
+          </span>
+          <p className="max-w-md text-sm leading-6 text-gold-100/50">
+            An alcohol-free aperitivo from the Côte d&rsquo;Azur.
+            Founding batch in preparation — every ingredient and every
+            date published, batch by batch.
+          </p>
+          <p className="text-xs text-gold-100/35">
+            © {new Date().getFullYear()} AZUR · xmstores.com
+          </p>
+        </div>
+      </footer>
+    </div>
   );
 }
