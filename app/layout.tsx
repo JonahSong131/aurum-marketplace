@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "AZUR — The Sunset Aperitivo | Alcohol-Free, Côte d'Azur Botanicals",
+  title: "CLARÉVA — The Sunset Aperitivo | Alcohol-Free, Côte d'Azur Botanicals",
   description:
-    "AZUR is an alcohol-free aperitivo made for the sunset hour on yachts and terraces of the Côte d'Azur. Menton lemon peel, blood orange, rosemary, olive leaf and gentian root. Every ingredient, every batch, fully transparent. Founding batch now reserving via WhatsApp.",
+    "CLARÉVA is an alcohol-free aperitivo made for the sunset hour on yachts and terraces of the Côte d'Azur. Menton lemon peel, blood orange, rosemary, olive leaf and gentian root. Every ingredient, every batch, fully transparent. Founding batch now reserving via WhatsApp.",
   keywords: [
     "alcohol-free aperitivo",
     "non-alcoholic aperitif",
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     "yacht drinks",
     "Monaco",
     "botanical aperitivo",
-    "AZUR",
+    "CLARÉVA",
   ],
   icons: {
     icon: { url: "/favicon.svg", type: "image/svg+xml" },

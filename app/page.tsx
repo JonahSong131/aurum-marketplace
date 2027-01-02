@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 
 /**
- * AZUR — The Sunset Aperitivo
+ * CLARÉVA — The Sunset Aperitivo
  * Founding-batch reservation page. No payment is taken on this site;
  * reservations happen over WhatsApp. Price A/B (€34 / €48) is assigned
  * once per visitor and stored in localStorage; the WhatsApp prefilled
@@ -113,8 +113,8 @@ export default function Home() {
     const priceText = price ? ` (€${price}/700ml founding batch)` : "";
     const text =
       topic === "gift"
-        ? `Hi, I'm interested in the AZUR three-bottle gift case with engraved yacht name. Please tell me the price and how to reserve.`
-        : `Hi, I'm interested in AZUR alcohol-free aperitivo${priceText}. Please tell me how to reserve.`;
+        ? `Hi, I'm interested in the CLARÉVA three-bottle gift case with engraved yacht name. Please tell me the price and how to reserve.`
+        : `Hi, I'm interested in CLARÉVA alcohol-free aperitivo${priceText}. Please tell me how to reserve.`;
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
   };
 
@@ -123,8 +123,8 @@ export default function Home() {
       {/* ---------- Header ---------- */}
       <header className="absolute inset-x-0 top-0 z-20">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
-          <span className="font-serif text-2xl font-semibold tracking-[0.35em] text-gold-100">
-            AZUR
+          <span className="font-serif text-xl font-semibold tracking-[0.22em] text-gold-100 sm:text-2xl">
+            CLARÉVA
           </span>
           <a
             href={waLink("reserve")}
@@ -146,6 +146,12 @@ export default function Home() {
         }}
       >
         <div className="mx-auto max-w-3xl text-center">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/clareva-logo.svg"
+            alt="CLARÉVA — Côte d'Azur"
+            className="mx-auto mb-10 w-52 rounded-3xl shadow-2xl ring-1 ring-white/20 sm:w-60"
+          />
           <p className="text-xs font-semibold uppercase tracking-[0.4em] text-gold-200/80">
             Côte d&rsquo;Azur · Alcohol-Free
           </p>
@@ -170,8 +176,8 @@ export default function Home() {
                     "linear-gradient(180deg,#a34a30 0%,#7e3524 55%,#5c2718 100%)",
                 }}
               >
-                <span className="font-serif text-2xl font-semibold tracking-[0.3em] text-gold-100">
-                  AZUR
+                <span className="font-serif text-lg font-semibold tracking-[0.14em] text-gold-100">
+                  CLARÉVA
                 </span>
                 <span className="mt-2 text-[10px] uppercase tracking-[0.25em] text-gold-100/70">
                   Sunset Aperitivo
@@ -214,7 +220,7 @@ export default function Home() {
             The ritual, kept
           </h2>
           <p className="mx-auto mt-5 max-w-xl leading-7 text-gold-100/75">
-            Pour one part AZUR over ice, add three parts sparkling water,
+            Pour one part CLARÉVA over ice, add three parts sparkling water,
             finish with a strip of lemon peel. Bitter first, citrus bright,
             a saline herbal finish — built to sit beside the wine list,
             not apologise to it.
@@ -413,8 +419,8 @@ export default function Home() {
       {/* ---------- Footer ---------- */}
       <footer className="border-t border-white/5 px-5 py-10">
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 text-center">
-          <span className="font-serif text-xl font-semibold tracking-[0.35em] text-gold-100">
-            AZUR
+          <span className="font-serif text-xl font-semibold tracking-[0.22em] text-gold-100">
+            CLARÉVA
           </span>
           <p className="max-w-md text-sm leading-6 text-gold-100/50">
             An alcohol-free aperitivo from the Côte d&rsquo;Azur.
@@ -422,7 +428,7 @@ export default function Home() {
             date published, batch by batch.
           </p>
           <p className="text-xs text-gold-100/35">
-            © {new Date().getFullYear()} AZUR · xmstores.com
+            © {new Date().getFullYear()} CLARÉVA · xmstores.com
           </p>
         </div>
       </footer>
